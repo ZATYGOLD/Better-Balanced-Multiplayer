@@ -223,6 +223,7 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
 
 - Food Maintenance: Antiquity, Exploration and Modern Buildings (Unique Buildings included) cost 1, 2 and 3 Food maintenance. Palace, City Hall, Warehouse Buildings, Walls and Defensive Fortifications are exempt.
 - Tonga: stronger start bias toward Coast (20, base 15) and Reefs (5, base none).
+- Resources: Horses, Iron, Niter and Rubber give +5% Production toward their units per copy, up to 20% (4 copies; was +3% per copy, no limit). Oil gives +5% toward its units per copy (was +3%) and +15% toward Factories (was +10%). Resource List All's Rubber also gives +15% toward Factories (was +10%).
 - Mementos:
   - Ankus: +1 War Support only on wars you declare, and only while an Army Commander has at least 3 Commendations (was +1 on all wars).
   - Anti-Machiavel: +1 free War Support on wars declared against you, only while an Army Commander has at least 3 Commendations (was +2, always).

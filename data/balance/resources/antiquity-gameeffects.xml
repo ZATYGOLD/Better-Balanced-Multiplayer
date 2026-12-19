@@ -1,14 +1,85 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Game Balance: resource modifiers loaded in Antiquity. -->
 <GameEffects xmlns="GameEffects">
-	<Modifier id="BBM_BALANCE_MOD_HORSES_CAVALRY_PRODUCTION" collection="COLLECTION_ALL_PLAYERS" effect="EFFECT_PLAYER_ADJUST_UNIT_PRODUCTION_PER_RESOURCE">
-		<Argument name="Percent">3</Argument>
+	<!-- +5% Production per copy of the resource, up to 4 copies (20%): one step per copy owned. -->
+	<Modifier id="BBM_BALANCE_MOD_HORSES_CAVALRY_PRODUCTION_1" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_RESOURCE_TYPE">
+				<Argument name="ResourceType">RESOURCE_HORSES</Argument>
+				<Argument name="Amount">1</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">5</Argument>
 		<Argument name="UnitClass">UNIT_CLASS_CAVALRY</Argument>
-		<Argument name="ResourceType">RESOURCE_HORSES</Argument>
 	</Modifier>
-	<Modifier id="BBM_BALANCE_MOD_IRON_INFANTRY_PRODUCTION" collection="COLLECTION_ALL_PLAYERS" effect="EFFECT_PLAYER_ADJUST_UNIT_PRODUCTION_PER_RESOURCE">
-		<Argument name="Percent">3</Argument>
+	<Modifier id="BBM_BALANCE_MOD_HORSES_CAVALRY_PRODUCTION_2" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_RESOURCE_TYPE">
+				<Argument name="ResourceType">RESOURCE_HORSES</Argument>
+				<Argument name="Amount">2</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">5</Argument>
+		<Argument name="UnitClass">UNIT_CLASS_CAVALRY</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MOD_HORSES_CAVALRY_PRODUCTION_3" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_RESOURCE_TYPE">
+				<Argument name="ResourceType">RESOURCE_HORSES</Argument>
+				<Argument name="Amount">3</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">5</Argument>
+		<Argument name="UnitClass">UNIT_CLASS_CAVALRY</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MOD_HORSES_CAVALRY_PRODUCTION_4" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_RESOURCE_TYPE">
+				<Argument name="ResourceType">RESOURCE_HORSES</Argument>
+				<Argument name="Amount">4</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">5</Argument>
+		<Argument name="UnitClass">UNIT_CLASS_CAVALRY</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MOD_IRON_INFANTRY_PRODUCTION_1" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_RESOURCE_TYPE">
+				<Argument name="ResourceType">RESOURCE_IRON</Argument>
+				<Argument name="Amount">1</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">5</Argument>
 		<Argument name="UnitClass">UNIT_CLASS_INFANTRY</Argument>
-		<Argument name="ResourceType">RESOURCE_IRON</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MOD_IRON_INFANTRY_PRODUCTION_2" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_RESOURCE_TYPE">
+				<Argument name="ResourceType">RESOURCE_IRON</Argument>
+				<Argument name="Amount">2</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">5</Argument>
+		<Argument name="UnitClass">UNIT_CLASS_INFANTRY</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MOD_IRON_INFANTRY_PRODUCTION_3" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_RESOURCE_TYPE">
+				<Argument name="ResourceType">RESOURCE_IRON</Argument>
+				<Argument name="Amount">3</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">5</Argument>
+		<Argument name="UnitClass">UNIT_CLASS_INFANTRY</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MOD_IRON_INFANTRY_PRODUCTION_4" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_RESOURCE_TYPE">
+				<Argument name="ResourceType">RESOURCE_IRON</Argument>
+				<Argument name="Amount">4</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">5</Argument>
+		<Argument name="UnitClass">UNIT_CLASS_INFANTRY</Argument>
 	</Modifier>
 </GameEffects>
