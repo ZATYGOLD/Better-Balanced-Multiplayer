@@ -230,8 +230,16 @@
 
 	<!-- Machiavelli -->
 	<Modifier id="BBM_BALANCE_MACHIAVELLI_MOD_INFLUENCE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_IS_CITY"/>
+		</SubjectRequirements>
 		<Argument name="Amount" type="ScaleByGameAge" extra="100">1</Argument>
 		<Argument name="YieldType">YIELD_DIPLOMACY</Argument>
+		<Argument name="Tooltip">LOC_TRAIT_LEADER_MACHIAVELLI_ABILITY_NAME</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MACHIAVELLI_LEVY_INFLUENCE" collection="COLLECTION_OWNER" effect="EFFECT_DIPLOMACY_ADJUST_DIPLOMATIC_ACTION_TYPE_EFFICIENCY">
+		<Argument name="Percent">20</Argument>
+		<Argument name="ActionType">DIPLOMACY_ACTION_CS_LEVY_UNIT</Argument>
 		<Argument name="Tooltip">LOC_TRAIT_LEADER_MACHIAVELLI_ABILITY_NAME</Argument>
 	</Modifier>
 
