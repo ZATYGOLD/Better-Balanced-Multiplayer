@@ -1,11 +1,3 @@
--- Abbasid
-UPDATE Adjacency_YieldChanges
-SET TilesRequired='2'
-WHERE ID='MadrasaUrbanScience';
-UPDATE Adjacency_YieldChanges
-SET TilesRequired='2'
-WHERE ID='MadrasaScienceScience';
-
 -- Chola
 UPDATE ModifierArguments SET Value=1
 WHERE Name='Amount' AND ModifierId='TRAIT_MOD_TOT_EX_TRADE_ROUTE_INFLUENCE';

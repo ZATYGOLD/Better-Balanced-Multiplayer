@@ -15,8 +15,6 @@
 		<!-- Shawnee -->
 		<Delete TargetType="TRADITION_HELIKHILENAWEWIPE_I"/>
 		<Row ProgressionTreeNodeType="NODE_CIVIC_AQ_SHAWNEE_ORIGINS" TargetKind="KIND_TRADITION" TargetType="BBM_BALANCE_TRADITION_TAKESIYAKE_YEPEPOKI_I" />
-		<!-- Joseon -->
-		<Row ProgressionTreeNodeType="NODE_CIVIC_AQ_FOUNDATION" TargetKind="KIND_MODIFIER" TargetType="MOD_PROGRESSION_TREE_JOSEON_CITY_LIMIT" UnlockDepth="1" RequiredTraitType="TRAIT_JOSEON"/>
 		<!-- Iron Working II -->
 		<Row ProgressionTreeNodeType="NODE_TECH_AQ_IRON_WORKING" TargetKind="KIND_UNIT" TargetType="UNIT_ARCHER_2" UnlockDepth="2"/>
 		<Row ProgressionTreeNodeType="NODE_TECH_AQ_IRON_WORKING" TargetKind="KIND_UNIT" TargetType="UNIT_BURNING_ARROW_3" UnlockDepth="2" RequiredTraitType="TRAIT_MISSISSIPPIAN"/>

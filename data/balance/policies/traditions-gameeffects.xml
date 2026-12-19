@@ -535,25 +535,6 @@
 		<String context="Preview">LOC_TRADITION_ROME_SYNCRETISM_COMBAT_PREVIEW</String>
 	</Modifier>
 
-	<!-- Sila -->
-	<Modifier id="BBM_BALANCE_STRATEGIC_ALLIES_MOD_ALLIANCE_ROUTE_YIELDS" collection="COLLECTION_OWNER" effect="EFFECT_MODIFY_PLAYER_TRADE_YIELD_CONVERSION">
-		<Argument name="Percent">25</Argument>
-		<Argument name="FromYieldType">YIELD_GOLD</Argument>
-		<Argument name="ToYieldType">YIELD_FOOD,YIELD_PRODUCTION</Argument>
-		<Argument name="Tooltip">LOC_TRADITION_THRONE_OF_MY_FATHERS_NAME</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_THE_GOLDEN_ROAD_MOD_ALLIANCE_ROUTE_YIELDS" collection="COLLECTION_OWNER" effect="EFFECT_MODIFY_PLAYER_TRADE_YIELD_CONVERSION">
-		<Argument name="Percent">25</Argument>
-		<Argument name="FromYieldType">YIELD_GOLD</Argument>
-		<Argument name="ToYieldType">YIELD_SCIENCE,YIELD_CULTURE</Argument>
-		<Argument name="Tooltip">LOC_TRADITION_THRONE_OF_MY_FATHERS_NAME</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_THE_GOLDEN_ROAD_II_MOD_ALLIANCE_ROUTE_YIELDS" collection="COLLECTION_OWNER" effect="EFFECT_MODIFY_PLAYER_TRADE_YIELD_CONVERSION">
-		<Argument name="Percent">50</Argument>
-		<Argument name="FromYieldType">YIELD_GOLD</Argument>
-		<Argument name="ToYieldType">YIELD_SCIENCE,YIELD_CULTURE</Argument>
-		<Argument name="Tooltip">LOC_TRADITION_THRONE_OF_MY_FATHERS_NAME</Argument>
-	</Modifier>
 	<!-- Tonga -->
 	<Modifier id="BBM_BALANCE_TAKUAKA_MOD_CITY_WAREHOUSE_BONUS_MO" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_GRANT_WAREHOUSE_YIELD">
 		<SubjectRequirements>
@@ -790,92 +771,6 @@
 		<Argument name="YieldType">YIELD_FOOD</Argument>
 		<Argument name="Amount">1</Argument>
 		<Argument name="Tooltip">LOC_TRADITION_AMERICA_SYNCRETISM_TOOLTIP</Argument>
-	</Modifier>
-
-	<!-- Joseon -->
-	<Modifier id="BBM_BALANCE_GWAGEO_I_CULTURE_SPECIALISTS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_WORKER_YIELD">
-		<Argument name="YieldType">YIELD_CULTURE</Argument>
-		<Argument name="Amount">2</Argument>
-		<Argument name="Tooltip">LOC_TRADITION_GWAGEO_I_NAME</Argument>
-		<String context="Description">LOC_TRADITION_GWAGEO_I_DESCRIPTION</String>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_GWAGEO_II_CULTURE_SPECIALISTS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_WORKER_YIELD">
-		<Argument name="YieldType">YIELD_CULTURE</Argument>
-		<Argument name="Amount">3</Argument>
-		<Argument name="Tooltip">LOC_TRADITION_GWAGEO_II_NAME</Argument>
-		<String context="Description">LOC_TRADITION_GWAGEO_DESCRIPTION</String>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_SILHAK_SCIENCE_SPECIALISTS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_WORKER_YIELD">
-		<Argument name="YieldType">YIELD_SCIENCE</Argument>
-		<Argument name="Amount">3</Argument>
-		<Argument name="Tooltip">LOC_TRADITION_SILHAK_NAME</Argument>
-		<String context="Description">LOC_TRADITION_SILHAK_DESCRIPTION</String>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_HERMIT_KINGDOM_I_ALL_CITIES_HAPPINESS_POP" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_POPULATION">
-		<SubjectRequirements><Requirement type="REQUIREMENT_CITY_IS_CITY"/></SubjectRequirements>
-		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
-		<Argument name="All">true</Argument>
-		<Argument name="Amount">1</Argument>
-		<Argument name="Divisor">2</Argument>
-		<Argument name="Tooltip">LOC_TRADITION_JOSEON_SYNCRETISM_ANTIQUITY_NAME</Argument>
-		<String context="Description">LOC_TRADITION_JOSEON_SYNCRETISM_ANTIQUITY_DESCRIPTION</String>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_HERMIT_KINGDOM_II_ALL_CITIES_HAPPINESS_POP" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_POPULATION">
-		<SubjectRequirements><Requirement type="REQUIREMENT_CITY_IS_CITY"/></SubjectRequirements>
-		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
-		<Argument name="All">true</Argument>
-		<Argument name="Amount">1</Argument>
-		<Argument name="Tooltip">LOC_TRADITION_JOSEON_SYNCRETISM_EXPLORATION_NAME</Argument>
-		<String context="Description">LOC_TRADITION_JOSEON_SYNCRETISM_EXPLORATION_DESCRIPTION</String>
-	</Modifier>
-
-	<!-- Yangban Bureaucracy scales once for each Specialist threshold reached. -->
-	<Modifier id="BBM_BALANCE_YANGBAN_I_SPECIALIST_1" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_ATTACH_MODIFIERS">
-		<SubjectRequirements><Requirement type="REQUIREMENT_CITY_IS_CITY"/></SubjectRequirements>
-		<Argument name="ModifierId">BBM_BALANCE_ATTACH_YANGBAN_I_SPECIALIST_1</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_ATTACH_YANGBAN_I_SPECIALIST_1" collection="COLLECTION_CITY_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
-		<SubjectRequirements><Requirement type="REQUIREMENT_PLOT_DISTRICT_CLASS"><Argument name="DistrictClass">CITYCENTER, URBAN</Argument></Requirement><Requirement type="REQUIREMENT_PLOT_HAS_X_WORKER_POPULATION"><Argument name="MinWorkerPopulation">1</Argument></Requirement></SubjectRequirements>
-		<Argument name="YieldType">YIELD_FOOD, YIELD_PRODUCTION</Argument><Argument name="Amount">1</Argument><Argument name="Tooltip">LOC_TRADITION_YANGBAN_BUREAUCRACY_I_NAME</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_YANGBAN_I_SPECIALIST_2" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_ATTACH_MODIFIERS">
-		<SubjectRequirements><Requirement type="REQUIREMENT_CITY_IS_CITY"/></SubjectRequirements>
-		<Argument name="ModifierId">BBM_BALANCE_ATTACH_YANGBAN_I_SPECIALIST_2</Argument>
-		<String context="Description">LOC_TRADITION_YANGBAN_BUREAUCRACY_I_DESCRIPTION</String>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_ATTACH_YANGBAN_I_SPECIALIST_2" collection="COLLECTION_CITY_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
-		<SubjectRequirements><Requirement type="REQUIREMENT_PLOT_DISTRICT_CLASS"><Argument name="DistrictClass">CITYCENTER, URBAN</Argument></Requirement><Requirement type="REQUIREMENT_PLOT_HAS_X_WORKER_POPULATION"><Argument name="MinWorkerPopulation">2</Argument></Requirement></SubjectRequirements>
-		<Argument name="YieldType">YIELD_FOOD, YIELD_PRODUCTION</Argument><Argument name="Amount">1</Argument><Argument name="Tooltip">LOC_TRADITION_YANGBAN_BUREAUCRACY_I_NAME</Argument>
-	</Modifier>
-
-	<Modifier id="BBM_BALANCE_YANGBAN_II_SPECIALIST_1" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_ATTACH_MODIFIERS">
-		<SubjectRequirements><Requirement type="REQUIREMENT_CITY_IS_CITY"/></SubjectRequirements><Argument name="ModifierId">BBM_BALANCE_ATTACH_YANGBAN_II_SPECIALIST_1</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_ATTACH_YANGBAN_II_SPECIALIST_1" collection="COLLECTION_CITY_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
-		<SubjectRequirements><Requirement type="REQUIREMENT_PLOT_DISTRICT_CLASS"><Argument name="DistrictClass">CITYCENTER, URBAN</Argument></Requirement><Requirement type="REQUIREMENT_PLOT_HAS_X_WORKER_POPULATION"><Argument name="MinWorkerPopulation">1</Argument></Requirement></SubjectRequirements>
-		<Argument name="YieldType">YIELD_FOOD, YIELD_PRODUCTION</Argument><Argument name="Amount">1</Argument><Argument name="Tooltip">LOC_TRADITION_YANGBAN_BUREAUCRACY_II_NAME</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_YANGBAN_II_SPECIALIST_2" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_ATTACH_MODIFIERS">
-		<SubjectRequirements><Requirement type="REQUIREMENT_CITY_IS_CITY"/></SubjectRequirements><Argument name="ModifierId">BBM_BALANCE_ATTACH_YANGBAN_II_SPECIALIST_2</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_ATTACH_YANGBAN_II_SPECIALIST_2" collection="COLLECTION_CITY_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
-		<SubjectRequirements><Requirement type="REQUIREMENT_PLOT_DISTRICT_CLASS"><Argument name="DistrictClass">CITYCENTER, URBAN</Argument></Requirement><Requirement type="REQUIREMENT_PLOT_HAS_X_WORKER_POPULATION"><Argument name="MinWorkerPopulation">2</Argument></Requirement></SubjectRequirements>
-		<Argument name="YieldType">YIELD_FOOD, YIELD_PRODUCTION</Argument><Argument name="Amount">1</Argument><Argument name="Tooltip">LOC_TRADITION_YANGBAN_BUREAUCRACY_II_NAME</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_YANGBAN_II_SPECIALIST_3" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_ATTACH_MODIFIERS">
-		<SubjectRequirements><Requirement type="REQUIREMENT_CITY_IS_CITY"/></SubjectRequirements><Argument name="ModifierId">BBM_BALANCE_ATTACH_YANGBAN_II_SPECIALIST_3</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_ATTACH_YANGBAN_II_SPECIALIST_3" collection="COLLECTION_CITY_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
-		<SubjectRequirements><Requirement type="REQUIREMENT_PLOT_DISTRICT_CLASS"><Argument name="DistrictClass">CITYCENTER, URBAN</Argument></Requirement><Requirement type="REQUIREMENT_PLOT_HAS_X_WORKER_POPULATION"><Argument name="MinWorkerPopulation">3</Argument></Requirement></SubjectRequirements>
-		<Argument name="YieldType">YIELD_FOOD, YIELD_PRODUCTION</Argument><Argument name="Amount">1</Argument><Argument name="Tooltip">LOC_TRADITION_YANGBAN_BUREAUCRACY_II_NAME</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_YANGBAN_II_SPECIALIST_4" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_ATTACH_MODIFIERS">
-		<SubjectRequirements><Requirement type="REQUIREMENT_CITY_IS_CITY"/></SubjectRequirements><Argument name="ModifierId">BBM_BALANCE_ATTACH_YANGBAN_II_SPECIALIST_4</Argument>
-		<String context="Description">LOC_TRADITION_YANGBAN_BUREAUCRACY_DESCRIPTION</String>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_ATTACH_YANGBAN_II_SPECIALIST_4" collection="COLLECTION_CITY_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
-		<SubjectRequirements><Requirement type="REQUIREMENT_PLOT_DISTRICT_CLASS"><Argument name="DistrictClass">CITYCENTER, URBAN</Argument></Requirement><Requirement type="REQUIREMENT_PLOT_HAS_X_WORKER_POPULATION"><Argument name="MinWorkerPopulation">4</Argument></Requirement></SubjectRequirements>
-		<Argument name="YieldType">YIELD_FOOD, YIELD_PRODUCTION</Argument><Argument name="Amount">1</Argument><Argument name="Tooltip">LOC_TRADITION_YANGBAN_BUREAUCRACY_II_NAME</Argument>
 	</Modifier>
 
 	<!-- Mexico -->

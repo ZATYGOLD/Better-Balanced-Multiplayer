@@ -9,17 +9,6 @@ SET Value = 3
 WHERE Name = 'Amount'
     AND ModifierId = 'ATTACH_COMBAT_STRENGTH_FRIENDLY_RELIGIOUS_CITY';
 
--- Chola
-UPDATE Unit_Stats
-SET Combat = 25, RangedCombat = 30, Bombard = 25
-WHERE UnitType = 'UNIT_KALAM';
-UPDATE Unit_Stats
-SET Combat = 30, RangedCombat = 35, Bombard = 30
-WHERE UnitType = 'UNIT_KALAM_2';
-UPDATE Unit_Stats
-SET Combat = 35, RangedCombat = 40, Bombard = 35
-WHERE UnitType = 'UNIT_KALAM_3';
-
 -- Ming
 UPDATE ModifierArguments
 SET Value = 0

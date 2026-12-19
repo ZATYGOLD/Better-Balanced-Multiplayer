@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="zatygolds-multiplayer-balance" version="00760" xmlns="ModInfo">
+<Mod id="zatygolds-multiplayer-balance" version="00770" xmlns="ModInfo">
 	<Properties>
 		<Name>LOC_MODULE_BBM_NAME</Name>
 		<Description>LOC_MODULE_BBM_DESCRIPTION</Description>
 		<Authors>Zatygold</Authors>
-		<Version>0.7.6</Version>
+		<Version>0.7.7</Version>
 		<Package>Mod</Package>
 		<LastUpdated>2026-11-17</LastUpdated>
 		<ShowInBrowser>1</ShowInBrowser>
@@ -1410,7 +1410,6 @@
 					<Item>data/balance/resources/exploration.xml</Item>
 					<Item>data/balance/resources/exploration-gameeffects.xml</Item>
 					<Item>data/balance/resources/exploration.sql</Item>
-					<Item>data/balance/progression-trees/exploration.xml</Item>
 					<Item>data/balance/policies/exploration.xml</Item>
 					<Item>data/balance/units/exploration.sql</Item>
 					<Item>data/balance/religion/pantheon-carryover.xml</Item>

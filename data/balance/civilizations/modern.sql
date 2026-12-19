@@ -15,20 +15,6 @@ UPDATE ModifierArguments
 SET Value='50'
 WHERE Name='PercentDefeatedStrength' AND ModifierId='COCORICO_MOD_CULTURE_ON_UNIT_DEFEAT';
 
--- Joseon
-UPDATE ModifierArguments
-SET Value='25'
-WHERE Name='Percent' AND ModifierId='MOD_SEOWON_YIELD_CONVERSION';
-
-UPDATE Buildings
-SET CapitalForbidden=0
-WHERE ConstructibleType IN ('BUILDING_CONFUCIAN_ACADEMY', 'BUILDING_PRINTING_HOUSE');
-
--- Mughal
-UPDATE ModifierArguments
-SET Value='75'
-WHERE Name='Percent' AND ModifierId='TRAIT_MOD_PARADISE_OF_NATIONS_GOLD';
-
 -- policy cards
 UPDATE ModifierArguments
 SET Value='10'

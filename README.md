@@ -1,6 +1,6 @@
 # Better Balanced Multiplayer
 
-Better Balanced Multiplayer (BBM) is a set of multiplayer features for **Sid Meier's Civilization VII**: a competitive turn timer, synchronized pause, competitive balance, multiplayer maps, pacing and gameplay settings, and lobby improvements. Current version: **0.7.6**, by Zatygold. **Multiplayer only:** single player keeps the game's own settings, text, keys and data (the one exception is Advisors Council moving to Ctrl+B).
+Better Balanced Multiplayer (BBM) is a set of multiplayer features for **Sid Meier's Civilization VII**: a competitive turn timer, synchronized pause, competitive balance, multiplayer maps, pacing and gameplay settings, and lobby improvements. Current version: **0.7.7**, by Zatygold. **Multiplayer only:** single player keeps the game's own settings, text, keys and data (the one exception is Advisors Council moving to Ctrl+B).
 
 ## Features
 
@@ -207,6 +207,19 @@ Better-Balanced-Multiplayer/
 Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Advanced Settings Pro; the copies in `maps/standard/` and `maps/scripts/` keep the base map names. The mod patches the base UI at runtime and replaces no base-game files. Diagnostics go to `UI.log`, tagged `BBM <feature>:`.
 
 ## Changelog
+
+### 0.7.7
+
+Game Balance returns these civilizations to the base game:
+
+- Abbasid: the Madrasa gives +1 Science adjacency for each Quarter and Science Building again (was +1 for every 2).
+- Achaemenid Persia: Hamarana Council gives Army Commanders a free Promotion again.
+- Khmer: Ksekam Chamnon's Happiness penalty is back: -5 / -10 / -15 Happiness in every City other than the Capital (Antiquity / Exploration / Modern).
+- Egypt: Gifts of Osiris gives +2 Production on Improvements and Districts on Navigable Rivers in every Age (was +1 per Age) and +1 Tourism from Wonders in Modern (was +2). Akhet I / II give +2 / +3 Food and Kemet I / II +2 / +3 Culture (were +1 / +2). The Medjay keeps its changes.
+- Silla: Strategic Allies and The Golden Road I / II give both players their full share again (100% Food and Production; 50% / 100% Science and Culture). Silla's share was halved, the ally got Gold instead, and part of the route's Gold was converted.
+- Chola: the Kalam's Combat Strength is back to 30 / 35 / 40, Ranged 35 / 40 / 45 and Bombard 30 / 35 / 40 (Tiers 1 / 2 / 3; were 5 lower).
+- Mughal: Paradise of Nations gives +100% Gold again (was +75%).
+- Joseon: back to the base game in every Age, to be rebalanced later. Cities other than the Capital get -1 Specialist Limit again (in Modern only without a Seowon), and the game's own City Limits return (BBM's started at 3 in Exploration and 4 in Modern). The Seowon converts 10% of Production to Culture (was 25%), and the Confucian Academy and Printing House can't be built in the Capital. Gwageo I / II give +1 Culture and Silhak +1 Science per Specialist (were +2 / +3 and +3). Hermit Kingdom I / II give Happiness per Population in the Capital only (was all Cities). Yangban Bureaucracy I / II give +1 / +2 Food and Production on Districts with at least 2 / 3 Specialists (was +1 per Specialist, up to 2 / 4). Yangbeobmiui has its -10% Culture in other Cities again.
 
 ### 0.7.6
 

@@ -162,14 +162,6 @@
 		<Argument name="Tooltip">LOC_TRAIT_GREAT_BRITAIN_ABILITY_NAME</Argument>
 	</Modifier>
 
-	<!-- Joseon -->
-	<Modifier id="BBM_BALANCE_JOSEON_EXPLORATION_STARTING_CITY_LIMIT" collection="COLLECTION_OWNER" effect="EFFECT_ADJUST_CITY_LIMIT" permanent="true">
-		<Argument name="Amount">3</Argument>
-	</Modifier>
-	<Modifier id="BBM_BALANCE_JOSEON_MODERN_STARTING_CITY_LIMIT" collection="COLLECTION_OWNER" effect="EFFECT_ADJUST_CITY_LIMIT" permanent="true">
-		<Argument name="Amount">4</Argument>
-	</Modifier>
-
 	<!-- Qajar -->
 	<Modifier id="BBM_BALANCE_MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_AQ" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_UNDER_SETTLEMENT_CAP">
 		<Argument name="Amount">1</Argument>

@@ -3,11 +3,7 @@
 <!-- Civilization changes loaded in this Age (every civilization, not only this Age's). -->
 <Database>
 	<TraitModifiers>
-		<!-- Khmer: remove the Happiness penalty from non-Capital Cities. -->
-		<Delete TraitType="TRAIT_KHMER_ABILITY" ModifierId="TRAIT_MOD_KSEKAM_CHAMNON_CITY_HAPPINESS_PENALTY"/>
 		<!-- Antiquity -->
-		<!-- Persia -->
-		<Delete ModifierId="TRAIT_MOD_HAMARANA_COMMANDER_PROMOTION"/>
 		<!-- Greece -->
 		<Row TraitType="TRAIT_GREECE_ABILITY" ModifierId="TRAIT_MOD_DEMOKRATIA_CULTURE_ESPIONAGE"/>
 		<Row TraitType="TRAIT_GREECE_ABILITY" ModifierId="BBM_BALANCE_TRAIT_MOD_DEMOKRATIA_CULTURE_OPEN_BORDERS_TOT_AQ"/>
@@ -29,8 +25,6 @@
 		<Delete TraitType="TRAIT_QAJAR_ABILITY" ModifierId="MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_AQ" />
 		<Row TraitType="TRAIT_QAJAR_ABILITY" ModifierId="BBM_BALANCE_MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_AQ" />
 		<Row TraitType="TRAIT_QAJAR_ABILITY" ModifierId="BBM_BALANCE_MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_AQ_CAPITAL" />
-		<!-- Joseon -->
-		<Delete ModifierId="MOD_JOSEON_NON_CAPITAL_SPECIALIST_LIMIT_DECREASE"/>
 		<!-- Russa -->
 		<Delete TraitType="TRAIT_RUSSIA_ABILITY" ModifierId="PROSVESHCHENIE_CITY_YIELDS"/>
 		<Row TraitType="TRAIT_RUSSIA_ABILITY" ModifierId="BBM_BALANCE_PROSVESHCHENIE_QUARTER_YIELDS"/>
