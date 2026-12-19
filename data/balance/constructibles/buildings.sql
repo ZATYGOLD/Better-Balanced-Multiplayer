@@ -15,6 +15,26 @@ SELECT ConstructibleType, 'BBM_BALANCE_BUILDING'
 FROM Constructibles
 WHERE ConstructibleClass='BUILDING';
 
+-- Food Maintenance: 1/2/3 Food for Antiquity/Exploration/Modern Buildings (Uniques included).
+-- Buildings with no Age (Palace, City Hall), Warehouses and Walls are exempt.
+INSERT OR REPLACE INTO Constructible_Maintenances (ConstructibleType, YieldType, Amount)
+SELECT c.ConstructibleType, 'YIELD_FOOD',
+    CASE c.Age
+        WHEN 'AGE_ANTIQUITY' THEN 1
+        WHEN 'AGE_EXPLORATION' THEN 2
+        WHEN 'AGE_MODERN' THEN 3
+    END
+FROM Constructibles c
+JOIN Buildings b
+ON b.ConstructibleType = c.ConstructibleType
+WHERE c.Age IN ('AGE_ANTIQUITY', 'AGE_EXPLORATION', 'AGE_MODERN')
+    AND NOT EXISTS (
+        SELECT 1
+        FROM TypeTags t
+        WHERE t.Type = c.ConstructibleType
+            AND t.Tag IN ('WAREHOUSE', 'DISTRICT_WALL')
+    );
+
 -- Exploration
 -- Tier 2
 UPDATE Constructibles

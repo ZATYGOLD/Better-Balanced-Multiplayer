@@ -71,3 +71,13 @@ WHERE name='OtherPercent' AND ModifierId IN ('STRATEGIC_ALLIES_MOD_ALLIANCE_ROUT
 UPDATE ModifierArguments
 SET value='25'
 WHERE name='OtherPercent' AND ModifierId='THE_GOLDEN_ROAD_II_MOD_ALLIANCE_ROUTE_YIELDS';
+
+-- Tonga
+-- Start bias: Coast 20 (base 15), Reefs and other aquatic Features 5 (base none).
+UPDATE StartBiasTerrains SET Score = 20
+WHERE CivilizationType = 'CIVILIZATION_TONGA'
+    AND TerrainType = 'TERRAIN_COAST';
+
+INSERT OR REPLACE INTO StartBiasFeatureClasses (CivilizationType, FeatureClassType, Score)
+SELECT 'CIVILIZATION_TONGA', 'FEATURE_CLASS_AQUATIC', 5
+WHERE EXISTS (SELECT 1 FROM Civilizations WHERE CivilizationType = 'CIVILIZATION_TONGA');

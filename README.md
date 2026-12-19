@@ -221,6 +221,8 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
 - Khmer: Pithi Chrat I / II give +1 / +2 Food on tiles with a Minor River (were on Floodplains).
 - Khmer: Ksekam Chamnon has a Happiness penalty again, now -1 / -2 / -3 in every City other than the Capital (Antiquity / Exploration / Modern; 0.7.6 had none, the base game -5 / -10 / -15).
 
+- Food Maintenance: Antiquity, Exploration and Modern Buildings (Unique Buildings included) cost 1, 2 and 3 Food maintenance. Palace, City Hall, Warehouse Buildings, Walls and Defensive Fortifications are exempt.
+- Tonga: stronger start bias toward Coast (20, base 15) and Reefs (5, base none).
 - Mementos:
   - Ankus: +1 War Support only on wars you declare, and only while an Army Commander has at least 3 Commendations (was +1 on all wars).
   - Anti-Machiavel: +1 free War Support on wars declared against you, only while an Army Commander has at least 3 Commendations (was +2, always).
