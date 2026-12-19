@@ -51,3 +51,15 @@ WHERE name='YieldType' AND ModifierId='KHMER_SYNCRETISM_WORKER_GOLD';
 UPDATE ModifierArguments
 SET value='YIELD_GOLD, YIELD_SCIENCE'
 WHERE name='YieldType' AND ModifierId='KHMER_SYNCRETISM_WORKER_SCIENCE';
+
+-- Silla
+-- Alliance Trade Routes: Silla keeps its share, the Ally gets less.
+UPDATE ModifierArguments
+SET value='50'
+WHERE name='SelfPercent' AND ModifierId='STRATEGIC_ALLIES_MOD_ALLIANCE_ROUTE_YIELDS';
+UPDATE ModifierArguments
+SET value='15'
+WHERE name='OtherPercent' AND ModifierId IN ('STRATEGIC_ALLIES_MOD_ALLIANCE_ROUTE_YIELDS', 'THE_GOLDEN_ROAD_MOD_ALLIANCE_ROUTE_YIELDS');
+UPDATE ModifierArguments
+SET value='25'
+WHERE name='OtherPercent' AND ModifierId='THE_GOLDEN_ROAD_II_MOD_ALLIANCE_ROUTE_YIELDS';

@@ -213,6 +213,7 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
 - Persia: Kara II no longer reduces Infantry Maintenance (was -2 Gold; -3 in the base game). Kara I already had no reduction.
 - Chola: Samayam no longer gives Influence for Trade Routes in Antiquity (was +1 per active Trade Route).
 - Chola: once a Kalam has moved or attacked this turn, it fights at about half strength: -18 / -20 / -23 on Ranged attacks and -15 / -18 / -20 when defending or bombarding (Tiers 1 / 2 / 3), so its second attack is weaker. A Kalam that hasn't moved or attacked fights at full strength.
+- Silla: alliance Trade Routes give the Ally less. Strategic Allies gives Food and Production equal to 50% of the route's Trade Income to Silla and 15% to the Ally, The Golden Road I gives Science and Culture at 50% / 15%, and The Golden Road II at 100% / 25% (base game: both players 100%, 50% and 100%).
 
 Game Balance returns these civilizations to the base game:
 
