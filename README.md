@@ -211,6 +211,8 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
 ### 0.7.7
 
 - Persia: Kara II no longer reduces Infantry Maintenance (was -2 Gold; -3 in the base game). Kara I already had no reduction.
+- Chola: Samayam no longer gives Influence for Trade Routes in Antiquity (was +1 per active Trade Route).
+- Chola: once a Kalam has moved or attacked this turn, it fights at about half strength: -18 / -20 / -23 on Ranged attacks and -15 / -18 / -20 when defending or bombarding (Tiers 1 / 2 / 3), so its second attack is weaker. A Kalam that hasn't moved or attacked fights at full strength.
 
 Game Balance returns these civilizations to the base game:
 

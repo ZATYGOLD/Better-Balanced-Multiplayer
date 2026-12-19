@@ -9,6 +9,8 @@
 		<Row TraitType="TRAIT_GREECE_ABILITY" ModifierId="BBM_BALANCE_TRAIT_MOD_DEMOKRATIA_CULTURE_OPEN_BORDERS_TOT_AQ"/>
 
 		<!-- Exploration -->
+		<!-- Chola -->
+		<Delete TraitType="TRAIT_CHOLA_ABILITY" ModifierId="TRAIT_MOD_TOT_AQ_TRADE_ROUTE_INFLUENCE"/>
 		<!-- Iceland -->
 		<Row TraitType="TRAIT_ICELAND_ABILITY" ModifierId="BBM_BALANCE_ICELAND_AQ_MOD_NATURAL_WONDER_CULTURE"/>
 		<!-- Mongolia -->

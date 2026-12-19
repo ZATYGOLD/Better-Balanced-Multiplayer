@@ -79,6 +79,64 @@
 		<Argument name="Amount">1</Argument><String context="Preview">LOC_ABILITY_LEGION_PREVIEW</String>
 	</Modifier>
 
+	<!-- Chola -->
+	<!-- Kalam: about half Combat Strength once it has moved or attacked this turn (Ranged when it attacks with Ranged, Combat otherwise). -->
+	<RequirementSet id="BBM_BALANCE_REQSET_KALAM_COMBAT_STRENGTH" type="REQUIREMENTSET_TEST_ANY">
+		<Requirement type="REQUIREMENT_PLAYER_IS_ATTACKING" inverse="true"/>
+		<Requirement type="REQUIREMENT_COMBAT_TYPE_MATCHES"><Argument name="CombatType">COMBAT_BOMBARD</Argument></Requirement>
+	</RequirementSet>
+	<Modifier id="BBM_BALANCE_KALAM_MOVED_COMBAT_1" collection="COLLECTION_UNIT_COMBAT" effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_UNIT_TYPE_MATCHES"><Argument name="UnitType">UNIT_KALAM</Argument></Requirement>
+			<Requirement type="REQUIREMENT_UNIT_HAS_MOVED"/>
+			<Requirement type="REQUIREMENT_REQUIREMENTSET_IS_MET"><Argument name="RequirementSetId">BBM_BALANCE_REQSET_KALAM_COMBAT_STRENGTH</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">-15</Argument><String context="Preview">LOC_BBM_BALANCE_KALAM_MOVED_PREVIEW</String>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_KALAM_MOVED_RANGED_1" collection="COLLECTION_UNIT_COMBAT" effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_UNIT_TYPE_MATCHES"><Argument name="UnitType">UNIT_KALAM</Argument></Requirement>
+			<Requirement type="REQUIREMENT_UNIT_HAS_MOVED"/>
+			<Requirement type="REQUIREMENT_PLAYER_IS_ATTACKING"/>
+			<Requirement type="REQUIREMENT_COMBAT_TYPE_MATCHES"><Argument name="CombatType">COMBAT_RANGED</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">-18</Argument><String context="Preview">LOC_BBM_BALANCE_KALAM_MOVED_PREVIEW</String>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_KALAM_MOVED_COMBAT_2" collection="COLLECTION_UNIT_COMBAT" effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_UNIT_TYPE_MATCHES"><Argument name="UnitType">UNIT_KALAM_2</Argument></Requirement>
+			<Requirement type="REQUIREMENT_UNIT_HAS_MOVED"/>
+			<Requirement type="REQUIREMENT_REQUIREMENTSET_IS_MET"><Argument name="RequirementSetId">BBM_BALANCE_REQSET_KALAM_COMBAT_STRENGTH</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">-18</Argument><String context="Preview">LOC_BBM_BALANCE_KALAM_MOVED_PREVIEW</String>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_KALAM_MOVED_RANGED_2" collection="COLLECTION_UNIT_COMBAT" effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_UNIT_TYPE_MATCHES"><Argument name="UnitType">UNIT_KALAM_2</Argument></Requirement>
+			<Requirement type="REQUIREMENT_UNIT_HAS_MOVED"/>
+			<Requirement type="REQUIREMENT_PLAYER_IS_ATTACKING"/>
+			<Requirement type="REQUIREMENT_COMBAT_TYPE_MATCHES"><Argument name="CombatType">COMBAT_RANGED</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">-20</Argument><String context="Preview">LOC_BBM_BALANCE_KALAM_MOVED_PREVIEW</String>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_KALAM_MOVED_COMBAT_3" collection="COLLECTION_UNIT_COMBAT" effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_UNIT_TYPE_MATCHES"><Argument name="UnitType">UNIT_KALAM_3</Argument></Requirement>
+			<Requirement type="REQUIREMENT_UNIT_HAS_MOVED"/>
+			<Requirement type="REQUIREMENT_REQUIREMENTSET_IS_MET"><Argument name="RequirementSetId">BBM_BALANCE_REQSET_KALAM_COMBAT_STRENGTH</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">-20</Argument><String context="Preview">LOC_BBM_BALANCE_KALAM_MOVED_PREVIEW</String>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_KALAM_MOVED_RANGED_3" collection="COLLECTION_UNIT_COMBAT" effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_UNIT_TYPE_MATCHES"><Argument name="UnitType">UNIT_KALAM_3</Argument></Requirement>
+			<Requirement type="REQUIREMENT_UNIT_HAS_MOVED"/>
+			<Requirement type="REQUIREMENT_PLAYER_IS_ATTACKING"/>
+			<Requirement type="REQUIREMENT_COMBAT_TYPE_MATCHES"><Argument name="CombatType">COMBAT_RANGED</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">-23</Argument><String context="Preview">LOC_BBM_BALANCE_KALAM_MOVED_PREVIEW</String>
+	</Modifier>
+
 	<!-- Iceland -->
 	<Modifier id="BBM_BALANCE_ICELAND_AQ_MOD_NATURAL_WONDER_CULTURE" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
 		<SubjectRequirements>

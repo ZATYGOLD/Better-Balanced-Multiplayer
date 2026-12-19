@@ -45,4 +45,14 @@
 		<Row TraitType="TRAIT_RUSSIA_ABILITY" ModifierId="BBM_BALANCE_PROSVESHCHENIE_TOWN_FOOD"/>
 		<Row TraitType="TRAIT_RUSSIA_ABILITY" ModifierId="BBM_BALANCE_PROSVESHCHENIE_TOWN_PRODUCTION"/>
 	</TraitModifiers>
+
+	<!-- Chola: Kalam -->
+	<UnitAbilityModifiers>
+		<Row UnitAbilityType="ABILITY_KALAM" ModifierId="BBM_BALANCE_KALAM_MOVED_COMBAT_1"/>
+		<Row UnitAbilityType="ABILITY_KALAM" ModifierId="BBM_BALANCE_KALAM_MOVED_RANGED_1"/>
+		<Row UnitAbilityType="ABILITY_KALAM" ModifierId="BBM_BALANCE_KALAM_MOVED_COMBAT_2"/>
+		<Row UnitAbilityType="ABILITY_KALAM" ModifierId="BBM_BALANCE_KALAM_MOVED_RANGED_2"/>
+		<Row UnitAbilityType="ABILITY_KALAM" ModifierId="BBM_BALANCE_KALAM_MOVED_COMBAT_3"/>
+		<Row UnitAbilityType="ABILITY_KALAM" ModifierId="BBM_BALANCE_KALAM_MOVED_RANGED_3"/>
+	</UnitAbilityModifiers>
 </Database>
