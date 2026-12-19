@@ -39,6 +39,11 @@ UPDATE Constructibles
 SET Cost='340'
 WHERE ConstructibleType='BUILDING_SHIPYARD';
 
+-- Mississippians: the Potkop costs half (base 40).
+UPDATE Constructibles
+SET Cost='20'
+WHERE ConstructibleType='IMPROVEMENT_POTKOP';
+
 -- Unique Improvements increase in Production cost by 25% of their base cost
 -- for each previous copy in the City, matching the Han and Ming Great Walls.
 UPDATE Constructibles

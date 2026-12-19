@@ -509,6 +509,12 @@
 		<Argument name="Tooltip">LOC_TRADITION_MAYA_SYNCRETISM_TOOLTIP</Argument>
 	</Modifier>
 
+	<!-- Mississippians: Shell-Tempered Pottery I covers every Building, like II, with its own adjacency so the two stack. -->
+	<Modifier id="BBM_BALANCE_SHELL_TEMPERED_POTTERY_MOD_BUILDING_GOLD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ACTIVATE_CONSTRUCTIBLE_ADJACENCY">
+		<Argument name="ConstructibleAdjacency">BBMBalanceShellTemperedPotteryWildcardResourceGold</Argument>
+		<String context="Description">LOC_TRADITION_SHELL_TEMPERED_POTTERY_DESCRIPTION</String>
+	</Modifier>
+
 	<!-- Rome -->
 	<Modifier id="BBM_BALANCE_LIMITANEI_TRADITION_COMBAT_1" collection="COLLECTION_PLAYER_COMBAT" effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
 		<OwnerRequirements><Requirement type="REQUIREMENT_PLAYER_TRADITION_SLOTS"><Argument name="MinFilled">1</Argument><Argument name="SlotTypes">TRADITION_CULTURE_SLOT</Argument></Requirement></OwnerRequirements>

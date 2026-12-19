@@ -39,6 +39,7 @@
 	<Adjacency_YieldChanges>
 		<!-- Mississippi -->
 		<Row ID="BBMBalancePotkopResourceGold" YieldType="YIELD_GOLD" YieldChange="1" TilesRequired="1" AdjacentResource="true"/>
+		<Row ID="BBMBalanceShellTemperedPotteryWildcardResourceGold" YieldType="YIELD_GOLD" YieldChange="1" TilesRequired="1" AdjacentResource="true"/>
 		<!-- Hawai'i Ahupua'a traditions -->
 		<Row ID="BBMBalanceAhupuaaICoastFood" Age="AGE_EXPLORATION" YieldType="YIELD_FOOD" YieldChange="1" TilesRequired="1" ProjectMaxYield="true" AdjacentTerrain="TERRAIN_COAST"/>
 		<Row ID="BBMBalanceAhupuaaIICoastFood" Age="AGE_MODERN" YieldType="YIELD_FOOD" YieldChange="2" TilesRequired="1" ProjectMaxYield="true" AdjacentTerrain="TERRAIN_COAST"/>
@@ -69,6 +70,7 @@
 		<Row YieldChangeId="BBMBalanceAshokaAllBuildingHappinessAdjacencyToImprovements" RequiresActivation="true" ConstructibleClass="BUILDING"/>
 		<Row YieldChangeId="BBMBalanceReidiGudannaVolcanoCulture" RequiresActivation="true" ConstructibleClass="BUILDING"/>
 		<Row YieldChangeId="BBMBalanceReidiGudannaNWCulture" RequiresActivation="true" ConstructibleClass="BUILDING"/>
+		<Row YieldChangeId="BBMBalanceShellTemperedPotteryWildcardResourceGold" RequiresActivation="true" ConstructibleClass="BUILDING"/>
 		<Row YieldChangeId="BBMBalanceShuseiKokuboProductionBuildingCoast" RequiresActivation="true" ConstructibleTag="PRODUCTION" CurrentAgeConstructiblesOnly="true"/>
 		<Row YieldChangeId="BBMBalanceSkazkiIWonderCulture" RequiresActivation="true" ConstructibleClass="BUILDING"/>
 		<Row YieldChangeId="BBMBalanceSkazkiIWonderScience" RequiresActivation="true" ConstructibleClass="BUILDING" HasBiome="BIOME_TUNDRA"/>
