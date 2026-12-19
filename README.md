@@ -221,6 +221,19 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
 - Khmer: Pithi Chrat I / II give +1 / +2 Food on tiles with a Minor River (were on Floodplains).
 - Khmer: Ksekam Chamnon has a Happiness penalty again, now -1 / -2 / -3 in every City other than the Capital (Antiquity / Exploration / Modern; 0.7.6 had none, the base game -5 / -10 / -15).
 
+- Mementos:
+  - Ankus: +1 War Support only on wars you declare, and only while an Army Commander has at least 3 Commendations (was +1 on all wars).
+  - Anti-Machiavel: +1 free War Support on wars declared against you, only while an Army Commander has at least 3 Commendations (was +2, always).
+  - Flag of Jhansi: +1 Influence per Age for each Commendation your Commanders have earned (was +1 per Army Commander Promotion; base game +2).
+  - Glass Armonica: +1 Science and +2 Happiness per Age in your Cities while in an Alliance (was +15 Science and Happiness per Age, empire-wide, for you and your Ally).
+  - Bifocals: Influence equal to 5% of each researched Technology's cost (was 25 per Age).
+  - Dhal: +1 Combat Strength defending in friendly territory (was +2).
+  - Gold Snuff Box: +10 Food per Age in Cities when in only one Alliance (was +20).
+  - Constitution: +1 Influence per slotted Tradition in your Capital only (was in every City).
+  - Lion Capital: +25% XP during a Celebration for Army Commanders only (was every Commander).
+  - Lotus Blossom: Science and Culture equal to 5% of your Gold income (was 4%).
+  - Note G: back to the base game, Production equal to 15% of each Tech or Civic Mastery's cost (was 10%).
+
 Game Balance returns these civilizations to the base game:
 
 - Abbasid: the Madrasa gives +1 Science adjacency for each Quarter and Science Building again (was +1 for every 2).

@@ -238,4 +238,66 @@
 		<Argument name="UnitType">UNIT_MERCHANT</Argument>
 		<Argument name="Amount">1</Argument>
 	</Modifier>
+
+	<!-- Ankus and Anti-Machiavel: active while an Army Commander has earned 3 Commendations. -->
+	<RequirementSet id="BBM_BALANCE_REQSET_ARMY_COMMANDER_3_COMMENDATIONS" type="REQUIREMENTSET_TEST_ALL">
+		<Requirement type="REQUIREMENT_PLAYER_HAS_COMMANDERS_WITH_X_LEVELS">
+			<Argument name="LevelCount">3</Argument>
+			<Argument name="CommanderCount">1</Argument>
+			<Argument name="OnlyCommendations">true</Argument>
+			<Argument name="DomainType">DOMAIN_LAND</Argument>
+		</Requirement>
+	</RequirementSet>
+	<Modifier id="BBM_BALANCE_MEMENTO_ANKUS_WAR_SUPPORT" collection="COLLECTION_OWNER" effect="EFFECT_ADJUST_WAR_SUPPORT_BONUS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_REQUIREMENTSET_IS_MET"><Argument name="RequirementSetId">BBM_BALANCE_REQSET_ARMY_COMMANDER_3_COMMENDATIONS</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">1</Argument>
+		<Argument name="IsAggressor">true</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MEMENTO_ANTI_MACHIAVEL_WAR_SUPPORT" collection="COLLECTION_OWNER" effect="EFFECT_ADJUST_WAR_SUPPORT_BONUS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_REQUIREMENTSET_IS_MET"><Argument name="RequirementSetId">BBM_BALANCE_REQSET_ARMY_COMMANDER_3_COMMENDATIONS</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">1</Argument>
+		<Argument name="IsAggressor">false</Argument>
+	</Modifier>
+
+	<!-- Flag of Jhansi: Influence per Commendation (the base Friedrich, Oblique pattern). -->
+	<Modifier id="BBM_BALANCE_MEMENTO_FLAG_OF_JHANSI_INFLUENCE" collection="COLLECTION_OWNER" effect="EFFECT_PLAYER_ADJUST_YIELD_PER_PROMOTION_LEVEL">
+		<Argument name="YieldType">YIELD_DIPLOMACY</Argument>
+		<Argument name="Amount" type="ScaleByGameAge" extra="100">1</Argument>
+		<Argument name="CommendationsOnly">true</Argument>
+	</Modifier>
+
+	<!-- Glass Armonica: City yields while in an Alliance. -->
+	<Modifier id="BBM_BALANCE_MEMENTO_GLASS_ARMONICA_SCIENCE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_IS_CITY"/>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_ALLIANCES"><Argument name="Amount">1</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_SCIENCE</Argument>
+		<Argument name="Amount" type="ScaleByGameAge" extra="100">1</Argument>
+		<Argument name="Tooltip">LOC_MEMENTO_BENJAMIN_FRANKLIN_GLASS_ARMONICA_NAME</Argument>
+		<String context="Description">LOC_MEMENTO_BENJAMIN_FRANKLIN_GLASS_ARMONICA_FUNCTIONAL_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_MEMENTO_GLASS_ARMONICA_HAPPINESS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_IS_CITY"/>
+			<Requirement type="REQUIREMENT_PLAYER_HAS_X_ALLIANCES"><Argument name="Amount">1</Argument></Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="Amount" type="ScaleByGameAge" extra="100">2</Argument>
+		<Argument name="Tooltip">LOC_MEMENTO_BENJAMIN_FRANKLIN_GLASS_ARMONICA_NAME</Argument>
+	</Modifier>
+
+	<!-- Constitution: the base per-Tradition Influence, in the Capital only. -->
+	<Modifier id="BBM_BALANCE_MEMENTO_CONSTITUTION_CAPITAL_INFLUENCE" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADJUST_YIELD_PER_ACTIVE_TRADITION">
+		<Argument name="CivUnique">true</Argument>
+		<Argument name="Invert">false</Argument>
+		<Argument name="YieldType">YIELD_DIPLOMACY</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_MEMENTO_WASHINGTON_CONSTITUTION_NAME</Argument>
+		<String context="Description">LOC_MEMENTO_WASHINGTON_CONSTITUTION_FUNCTIONAL_DESCRIPTION</String>
+	</Modifier>
 </GameEffects>

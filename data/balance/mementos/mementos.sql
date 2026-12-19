@@ -6,26 +6,34 @@ SET Value = '5'
 WHERE ModifierId = 'MEMENTO_HATSHEPSUT_URAEUS_MODIFIER'
     AND Name = 'Amount';
 
--- Note G: Production equal to 10% of the completed Tech/Civic Mastery cost.
-UPDATE ModifierArguments
-SET Value = '10'
+-- Flag of Jhansi: +1 Influence per Age per Commander Commendation.
+DELETE FROM MementoModifiers
+WHERE MementoType = 'MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI';
+
+INSERT OR REPLACE INTO MementoModifiers (MementoType, ModifierId)
+SELECT 'MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI', ModifierId
+FROM Modifiers
 WHERE ModifierId IN (
-    'MEMENTO_ADA_LOVELACE_NOTE_G_MODIFIER_1',
-    'MEMENTO_ADA_LOVELACE_NOTE_G_MODIFIER_2'
+    'BBM_BALANCE_MEMENTO_FLAG_OF_JHANSI_INFLUENCE'
 )
-    AND Name = 'PercentCost';
+    AND EXISTS (SELECT 1 FROM Mementos WHERE MementoType = 'MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI');
 
--- Flag of Jhansi: +1 Influence per Army Commander promotion.
-UPDATE ModifierArguments
-SET Value = '1'
-WHERE ModifierId = 'MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_MODIFIER'
-    AND Name = 'Amount';
-
--- Lion Capital: +25% Commander XP during Celebrations.
+-- Lion Capital: +25% Army Commander XP during Celebrations.
 UPDATE ModifierArguments
 SET Value = '25'
 WHERE ModifierId = 'MEMENTO_ASHOKA_CONQUEROR_LION_CAPITAL_MODIFIER'
     AND Name = 'Percent';
+
+UPDATE RequirementArguments
+SET Value = 'UNIT_CLASS_ARMY_COMMANDER'
+WHERE Name = 'Tag'
+    AND RequirementId IN (
+        SELECT rsr.RequirementId
+        FROM Modifiers m
+        JOIN RequirementSetRequirements rsr
+        ON rsr.RequirementSetId = m.SubjectRequirementSetId
+        WHERE m.ModifierId = 'MEMENTO_ASHOKA_CONQUEROR_LION_CAPITAL_MODIFIER'
+    );
 
 -- Warclub: Infantry and Ranged Units receive +1 Combat Strength per 2
 -- City-States the player is Suzerain of.
@@ -490,3 +498,77 @@ INSERT OR REPLACE INTO MementoModifiers (MementoType, ModifierId)
 SELECT 'MEMENTO_FOUNDATION_POCHTECA_BACKPACK', 'BBM_BALANCE_MEMENTO_POCHTECA_FREE_MERCHANT'
 WHERE EXISTS (SELECT 1 FROM Mementos WHERE MementoType = 'MEMENTO_FOUNDATION_POCHTECA_BACKPACK')
     AND EXISTS (SELECT 1 FROM Modifiers WHERE ModifierId = 'BBM_BALANCE_MEMENTO_POCHTECA_FREE_MERCHANT');
+
+-- Ankus: +1 War Support on wars you declare, with an Army Commander at 3 Commendations.
+DELETE FROM MementoModifiers
+WHERE MementoType = 'MEMENTO_TRUNG_ANKUS';
+
+INSERT OR REPLACE INTO MementoModifiers (MementoType, ModifierId)
+SELECT 'MEMENTO_TRUNG_ANKUS', ModifierId
+FROM Modifiers
+WHERE ModifierId IN (
+    'BBM_BALANCE_MEMENTO_ANKUS_WAR_SUPPORT'
+)
+    AND EXISTS (SELECT 1 FROM Mementos WHERE MementoType = 'MEMENTO_TRUNG_ANKUS');
+
+-- Anti-Machiavel: +1 War Support on wars declared against you, with an Army Commander at 3 Commendations.
+DELETE FROM MementoModifiers
+WHERE MementoType = 'MEMENTO_FRIEDRICH_BAROQUE_ANTI_MACHIAVEL';
+
+INSERT OR REPLACE INTO MementoModifiers (MementoType, ModifierId)
+SELECT 'MEMENTO_FRIEDRICH_BAROQUE_ANTI_MACHIAVEL', ModifierId
+FROM Modifiers
+WHERE ModifierId IN (
+    'BBM_BALANCE_MEMENTO_ANTI_MACHIAVEL_WAR_SUPPORT'
+)
+    AND EXISTS (SELECT 1 FROM Mementos WHERE MementoType = 'MEMENTO_FRIEDRICH_BAROQUE_ANTI_MACHIAVEL');
+
+-- Glass Armonica: +1 Science and +2 Happiness per Age in Cities while in an Alliance (the Ally gets nothing).
+DELETE FROM MementoModifiers
+WHERE MementoType = 'MEMENTO_BENJAMIN_FRANKLIN_GLASS_ARMONICA';
+
+INSERT OR REPLACE INTO MementoModifiers (MementoType, ModifierId)
+SELECT 'MEMENTO_BENJAMIN_FRANKLIN_GLASS_ARMONICA', ModifierId
+FROM Modifiers
+WHERE ModifierId IN (
+    'BBM_BALANCE_MEMENTO_GLASS_ARMONICA_SCIENCE',
+    'BBM_BALANCE_MEMENTO_GLASS_ARMONICA_HAPPINESS'
+)
+    AND EXISTS (SELECT 1 FROM Mementos WHERE MementoType = 'MEMENTO_BENJAMIN_FRANKLIN_GLASS_ARMONICA');
+
+-- Bifocals: Influence equal to 5% of each researched Technology's cost.
+DELETE FROM ModifierArguments
+WHERE ModifierId = 'MEMENTO_BENJAMIN_FRANKLIN_BIFOCALS_MODIFIER'
+    AND Name = 'Amount';
+
+INSERT OR REPLACE INTO ModifierArguments (ModifierId, Name, Value)
+SELECT ModifierId, 'PercentCost', '5'
+FROM Modifiers
+WHERE ModifierId = 'MEMENTO_BENJAMIN_FRANKLIN_BIFOCALS_MODIFIER';
+
+-- Dhal: +1 Combat Strength defending in friendly territory.
+UPDATE ModifierArguments SET Value = '1'
+WHERE ModifierId = 'MEMENTO_LAKSHMIBAI_DHAL_MODIFIER_2'
+    AND Name = 'Amount';
+
+-- Gold Snuff Box: +10 Food per Age in Cities when in only one Alliance.
+UPDATE ModifierArguments SET Value = '10'
+WHERE ModifierId = 'MEMENTO_BOLIVAR_GOLD_SNUFF_BOX_MODIFIER'
+    AND Name = 'Amount';
+
+-- Constitution: Influence per slotted Tradition in the Capital only.
+DELETE FROM MementoModifiers
+WHERE MementoType = 'MEMENTO_WASHINGTON_CONSTITUTION';
+
+INSERT OR REPLACE INTO MementoModifiers (MementoType, ModifierId)
+SELECT 'MEMENTO_WASHINGTON_CONSTITUTION', ModifierId
+FROM Modifiers
+WHERE ModifierId IN (
+    'BBM_BALANCE_MEMENTO_CONSTITUTION_CAPITAL_INFLUENCE'
+)
+    AND EXISTS (SELECT 1 FROM Mementos WHERE MementoType = 'MEMENTO_WASHINGTON_CONSTITUTION');
+
+-- Lotus Blossom: Science and Culture equal to 5% of Gold income.
+UPDATE ModifierArguments SET Value = '5'
+WHERE ModifierId = 'MEMENTO_XERXES_KING_LOTUS_BLOSSOM_MODIFIER'
+    AND Name = 'Percent';
