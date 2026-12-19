@@ -49,6 +49,10 @@ INSERT OR REPLACE INTO ModifierArguments (ModifierId, Name, Value)
 VALUES ('TRAIT_MOD_DHAMMA_THAMBHA_CELEBRATION_HEAL', 'UnitTag', 'UNIT_CLASS_CAVALRY');
 
 -- Khmer
+-- Ksekam Chamnon: -1 Happiness per Age in Cities other than the Capital (base -5).
+UPDATE ModifierArguments
+SET Value=-1
+WHERE Name='Amount' AND ModifierId='TRAIT_MOD_KSEKAM_CHAMNON_CITY_HAPPINESS_PENALTY';
 UPDATE ModifierArguments
 SET value='YIELD_GOLD, YIELD_SCIENCE'
 WHERE name='YieldType' AND ModifierId='KHMER_SYNCRETISM_WORKER_GOLD';

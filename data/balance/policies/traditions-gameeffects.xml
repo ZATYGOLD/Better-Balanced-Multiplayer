@@ -460,20 +460,20 @@
 	</Modifier>
 
 	<!-- Khmer -->
-	<Modifier id="BBM_BALANCE_PITHI_CHRAT_I_FLOODPLAIN_FOOD" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
+	<Modifier id="BBM_BALANCE_PITHI_CHRAT_I_MINOR_RIVER_FOOD" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
 		<SubjectRequirements>
-			<Requirement type="REQUIREMENT_PLOT_FEATURE_TYPE_MATCHES">
-				<Argument name="FeatureClassType">FEATURE_CLASS_FLOODPLAIN</Argument>
+			<Requirement type="REQUIREMENT_PLOT_IS_RIVER">
+				<Argument name="Minor">true</Argument>
 			</Requirement>
 		</SubjectRequirements>
 		<Argument name="YieldType">YIELD_FOOD</Argument>
 		<Argument name="Amount">1</Argument>
 		<Argument name="Tooltip">LOC_TRADITION_PITHI_CHRAT_TOOLTIP</Argument>
 	</Modifier>
-	<Modifier id="BBM_BALANCE_PITHI_CHRAT_II_FLOODPLAIN_FOOD" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
+	<Modifier id="BBM_BALANCE_PITHI_CHRAT_II_MINOR_RIVER_FOOD" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
 		<SubjectRequirements>
-			<Requirement type="REQUIREMENT_PLOT_FEATURE_TYPE_MATCHES">
-				<Argument name="FeatureClassType">FEATURE_CLASS_FLOODPLAIN</Argument>
+			<Requirement type="REQUIREMENT_PLOT_IS_RIVER">
+				<Argument name="Minor">true</Argument>
 			</Requirement>
 		</SubjectRequirements>
 		<Argument name="YieldType">YIELD_FOOD</Argument>

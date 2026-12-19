@@ -213,18 +213,18 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
 - Persia: Kara II no longer reduces Infantry Maintenance (was -2 Gold; -3 in the base game). Kara I already had no reduction.
 - Chola: Samayam no longer gives Influence for Trade Routes in Antiquity (was +1 per active Trade Route).
 - Chola: once a Kalam has moved or attacked this turn, it fights at about half strength: -18 / -20 / -23 on Ranged attacks and -15 / -18 / -20 when defending or bombarding (Tiers 1 / 2 / 3), so its second attack is weaker. A Kalam that hasn't moved or attacked fights at full strength.
-- Silla: alliance Trade Routes give the Ally less. Strategic Allies gives Food and Production equal to 50% of the route's Trade Income to Silla and 15% to the Ally, The Golden Road I gives Science and Culture at 50% / 15%, and The Golden Road II at 100% / 25% (base game: both players 100%, 50% and 100%).
+- Silla: alliance Trade Routes give the Ally less. Strategic Allies gives Food and Production equal to 50% of the route's Trade Income to Silla and 15% to the Ally, The Golden Road I gives Science and Culture at 50% / 15%, and The Golden Road II at 100% / 25% (base game: both players 100%, 50% and 100%). This replaces 0.7.6's version, where Silla's share was halved, the Ally got Gold instead, and part of the route's Gold was converted.
 - Maurya: Dhamma Thambha fully heals only Cavalry Units when you enter a Celebration (was every Land Unit).
 - Mississippians: the Potkop costs 20 Production on Standard speed (was 40), and each previous copy in the City adds 5 (was 10).
 - Mississippians: Shell-Tempered Pottery I gives every Building a +1 Gold adjacency for Resources (was Food, Gold and Warehouse Buildings only). It stacks with Shell-Tempered Pottery II.
+- Khmer: Pithi Chrat I / II give +1 / +2 Food on tiles with a Minor River (were on Floodplains).
+- Khmer: Ksekam Chamnon has a Happiness penalty again, now -1 / -2 / -3 in every City other than the Capital (Antiquity / Exploration / Modern; 0.7.6 had none, the base game -5 / -10 / -15).
 
 Game Balance returns these civilizations to the base game:
 
 - Abbasid: the Madrasa gives +1 Science adjacency for each Quarter and Science Building again (was +1 for every 2).
 - Achaemenid Persia: Hamarana Council gives Army Commanders a free Promotion again.
-- Khmer: Ksekam Chamnon's Happiness penalty is back: -5 / -10 / -15 Happiness in every City other than the Capital (Antiquity / Exploration / Modern).
 - Egypt: Gifts of Osiris gives +2 Production on Improvements and Districts on Navigable Rivers in every Age (was +1 per Age) and +1 Tourism from Wonders in Modern (was +2). Akhet I / II give +2 / +3 Food and Kemet I / II +2 / +3 Culture (were +1 / +2). The Medjay keeps its changes.
-- Silla: Strategic Allies and The Golden Road I / II give both players their full share again (100% Food and Production; 50% / 100% Science and Culture). Silla's share was halved, the ally got Gold instead, and part of the route's Gold was converted.
 - Chola: the Kalam's Combat Strength is back to 30 / 35 / 40, Ranged 35 / 40 / 45 and Bombard 30 / 35 / 40 (Tiers 1 / 2 / 3; were 5 lower).
 - Mughal: Paradise of Nations gives +100% Gold again (was +75%).
 - Joseon: back to the base game in every Age, to be rebalanced later. Cities other than the Capital get -1 Specialist Limit again (in Modern only without a Seowon), and the game's own City Limits return (BBM's started at 3 in Exploration and 4 in Modern). The Seowon converts 10% of Production to Culture (was 25%), and the Confucian Academy and Printing House can't be built in the Capital. Gwageo I / II give +1 Culture and Silhak +1 Science per Specialist (were +2 / +3 and +3). Hermit Kingdom I / II give Happiness per Population in the Capital only (was all Cities). Yangban Bureaucracy I / II give +1 / +2 Food and Production on Districts with at least 2 / 3 Specialists (was +1 per Specialist, up to 2 / 4). Yangbeobmiui has its -10% Culture in other Cities again.
