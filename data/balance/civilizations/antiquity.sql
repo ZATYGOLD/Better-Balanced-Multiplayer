@@ -30,14 +30,9 @@ SET value=3
 WHERE name='Amount' AND ModifierId='HAN_SYNCRETISM_MODERN_MOD_SCIENCE_PER_TRADITION';
 
 -- Persia
--- In the current game data, the Infantry maintenance effects are attached
--- to Kara I/II (rather than Shahanshah I/II).
+-- Kara I and II: no Infantry Maintenance reduction.
 DELETE FROM TraditionModifiers
-WHERE TraditionType='TRADITION_KARA' AND ModifierId='KARA_MOD_CLASS_INFANTRY_MAINTENANCE';
-
-UPDATE ModifierArguments
-SET Value=2
-WHERE Name='Amount' AND ModifierId='KARA_II_MOD_CLASS_INFANTRY_MAINTENANCE';
+WHERE ModifierId IN ('KARA_MOD_CLASS_INFANTRY_MAINTENANCE', 'KARA_II_MOD_CLASS_INFANTRY_MAINTENANCE');
 
 -- Heian
 UPDATE Adjacency_YieldChanges
