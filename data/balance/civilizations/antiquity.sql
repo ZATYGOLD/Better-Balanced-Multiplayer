@@ -44,6 +44,10 @@ UPDATE ModifierArguments
 SET Value=25
 WHERE Name='Percent' AND ModifierId='MOD_MAURYA_MATHA_HAPPINESS';
 
+-- Dhamma Thambha: the Celebration heal covers Cavalry only (the Charlemagne Celebration trigger's UnitTag).
+INSERT OR REPLACE INTO ModifierArguments (ModifierId, Name, Value)
+VALUES ('TRAIT_MOD_DHAMMA_THAMBHA_CELEBRATION_HEAL', 'UnitTag', 'UNIT_CLASS_CAVALRY');
+
 -- Khmer
 UPDATE ModifierArguments
 SET value='YIELD_GOLD, YIELD_SCIENCE'
