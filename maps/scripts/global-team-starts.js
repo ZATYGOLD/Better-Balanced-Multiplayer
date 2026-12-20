@@ -132,37 +132,33 @@ function buildEastWestTeamRegions(playerCount, primaryLandmass) {
 	const farEastStart = Math.floor(west + width * 0.76);
 	const lowerNorth = Math.floor(south + height * 0.45);
 	const upperSouth = Math.ceil(south + height * 0.55);
-	const makeRegion = (regionWest, regionEast, regionSouth, regionNorth, role) => ({
+	const makeRegion = (regionWest, regionEast, regionSouth, regionNorth) => ({
 		west: regionWest,
 		east: regionEast,
 		south: regionSouth,
-		north: regionNorth,
-		continent: -1,
-		_eastWestRole: role
+		north: regionNorth
 	});
 
-	const westBackFull = makeRegion(west, farWestEnd, south, north, "west-backline");
-	const eastBackFull = makeRegion(farEastStart, east, south, north, "east-backline");
-	const westFrontFull = makeRegion(innerWestStart, innerWestEnd, south, north, "west-frontline");
-	const eastFrontFull = makeRegion(innerEastStart, innerEastEnd, south, north, "east-frontline");
-	const westBackLower = makeRegion(west, farWestEnd, south, lowerNorth, "west-backline-lower");
-	const eastBackLower = makeRegion(farEastStart, east, south, lowerNorth, "east-backline-lower");
-	const westBackUpper = makeRegion(west, farWestEnd, upperSouth, north, "west-backline-upper");
-	const eastBackUpper = makeRegion(farEastStart, east, upperSouth, north, "east-backline-upper");
-	const westFrontLower = makeRegion(innerWestStart, innerWestEnd, south, lowerNorth, "west-frontline-lower");
-	const eastFrontLower = makeRegion(innerEastStart, innerEastEnd, south, lowerNorth, "east-frontline-lower");
-	const westFrontUpper = makeRegion(innerWestStart, innerWestEnd, upperSouth, north, "west-frontline-upper");
-	const eastFrontUpper = makeRegion(innerEastStart, innerEastEnd, upperSouth, north, "east-frontline-upper");
+	const westBackFull = makeRegion(west, farWestEnd, south, north);
+	const eastBackFull = makeRegion(farEastStart, east, south, north);
+	const westFrontFull = makeRegion(innerWestStart, innerWestEnd, south, north);
+	const eastFrontFull = makeRegion(innerEastStart, innerEastEnd, south, north);
+	const westBackLower = makeRegion(west, farWestEnd, south, lowerNorth);
+	const eastBackLower = makeRegion(farEastStart, east, south, lowerNorth);
+	const westBackUpper = makeRegion(west, farWestEnd, upperSouth, north);
+	const eastBackUpper = makeRegion(farEastStart, east, upperSouth, north);
+	const westFrontLower = makeRegion(innerWestStart, innerWestEnd, south, lowerNorth);
+	const eastFrontLower = makeRegion(innerEastStart, innerEastEnd, south, lowerNorth);
+	const westFrontUpper = makeRegion(innerWestStart, innerWestEnd, upperSouth, north);
+	const eastFrontUpper = makeRegion(innerEastStart, innerEastEnd, upperSouth, north);
 
 	if (playerCount === 2) {
-		// Duel combines each side's backline and frontline territory into one
-		// broad region. A slightly wider 18% center gap keeps both capitals out
-		// of the exact middle without forcing them to the extreme map edges.
+		// Each side's backline and frontline as one region, with an 18% center gap.
 		const duelWestEnd = Math.floor(west + width * 0.41);
 		const duelEastStart = Math.ceil(west + width * 0.59);
 		return [
-			makeRegion(west, duelWestEnd, south, north, "duel-west"),
-			makeRegion(duelEastStart, east, south, north, "duel-east")
+			makeRegion(west, duelWestEnd, south, north),
+			makeRegion(duelEastStart, east, south, north)
 		];
 	}
 	if (playerCount === 4) {
@@ -262,16 +258,6 @@ function getRegionTiles(region) {
 	const tiles = [];
 	for (let y = region.south; y <= region.north; y++) {
 		for (let x = region.west; x <= region.east; x++) tiles.push({ x, y });
-	}
-	return tiles;
-}
-
-function getWholeMapTiles() {
-	const tiles = [];
-	const width = GameplayMap.getGridWidth();
-	const height = GameplayMap.getGridHeight();
-	for (let y = 0; y < height; y++) {
-		for (let x = 0; x < width; x++) tiles.push({ x, y });
 	}
 	return tiles;
 }
@@ -541,7 +527,7 @@ function buildHardRegionEmergencySolution(ctx, playerIds, tileSets) {
 				minimumDistance = Math.min(minimumDistance, GameplayMap.getPlotDistance(tile.x, tile.y, other.x, other.y));
 			}
 			const { base, bias } = startScore(ctx, playerId, tile);
-			let score = Math.max(0, base) + bias;
+			let score = (Number.isFinite(base) ? Math.max(0, base) : 0) + bias;
 			if (matchesExact(ctx, playerId, tile)) score += 1000000000;
 			else if (matchesLakeFallback(ctx, playerId, tile)) score += 500000000;
 			if (GameplayMap.isFreshWater(tile.x, tile.y)) score += 100000000;
@@ -572,19 +558,15 @@ function validateHardRegionMembership(playerIds, solution, tileSets) {
 
 // ============================ Placement ============================
 
-function applyGlobalTeamStarts() {
+function applyGlobalTeamStarts(originalStarts) {
 	const ctx = createPlacementContext();
 	const playerCount = getSelectedPlayerCount();
 	const aliveMajorIds = Players.getAliveMajorIds();
-	const originalStarts = new Map();
-	for (const playerId of aliveMajorIds) {
-		originalStarts.set(playerId, StartPositioner.getStartPosition(playerId));
-	}
 
 	let tileSets;
 	let placementLabel = "whole-map";
 	if (playerCount === 0) {
-		const wholeMapTiles = getWholeMapTiles();
+		const wholeMapTiles = getRegionTiles({ west: 0, east: GameplayMap.getGridWidth() - 1, south: 0, north: GameplayMap.getGridHeight() - 1 });
 		tileSets = aliveMajorIds.map(() => wholeMapTiles);
 	} else {
 		let regionPlayerCount = playerCount;
@@ -650,13 +632,8 @@ function applyGlobalTeamStarts() {
 		console.log(`BBM player placement: rejected ${attempt.label}: ${failures.join("; ")}`);
 	}
 
-	// If a genuinely impossible leader/civilization combination blocks the
-	// complete arrangement, isolate only the smallest-candidate strict player
-	// and restart the entire placement. Other strict players remain mandatory.
-	// Competitive modes always reuse their designated tile sets here: region
-	// membership is a hard constraint and is never widened by recovery. This
-	// prevents one contradiction from reverting every civilization to an
-	// invalid vanilla start.
+	// When no arrangement meets every strict bias, drop only the strict player with
+	// the fewest candidates and restart; team regions are never widened.
 	let enforcedStrictPlayerIds = new Set(allStrictPlayerIds);
 	const relaxedStrictPlayerIds = new Set();
 	while (solution == null && enforcedStrictPlayerIds.size > 0 && !passExpired(ctx)) {
@@ -795,7 +772,7 @@ function applyGlobalTeamStartsSafely() {
 		originalStarts.set(playerId, StartPositioner.getStartPosition(playerId));
 	}
 	try {
-		applyGlobalTeamStarts();
+		applyGlobalTeamStarts(originalStarts);
 	} catch (error) {
 		for (const [playerId, plotIndex] of originalStarts) {
 			if (plotIndex >= 0) StartPositioner.setStartPosition(plotIndex, playerId);

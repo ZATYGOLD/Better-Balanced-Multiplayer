@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Pantheon modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Earth Goddess: Science instead of Happiness. -->
 	<Modifier id="BBM_BALANCE_MOD_PANTHEON_EARTH_GODDESS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">

@@ -63,7 +63,7 @@ function onChat(data) {
 		const idx = body.indexOf(":");
 		const fn = handlers[idx >= 0 ? body.slice(0, idx) : body];
 		fn?.({ from: data.fromPlayer, arg: idx >= 0 ? body.slice(idx + 1) : undefined });
-	} catch (e) { /* ignore malformed */ }
+	} catch (e) { log(`command failed: ${e}`); }
 }
 
 /** Keep command lines out of the chat window. */

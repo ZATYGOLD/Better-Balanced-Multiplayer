@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: diplomacy modifiers. -->
 <GameEffects xmlns="GameEffects">
-	<!-- Military Aid: Production towards Military Units instead of Combat Strength. -->
+	<!-- Military Aid: Production toward Military Units instead of Combat Strength. -->
 	<Modifier id="BBM_BALANCE_PLAYER_DIPLOMACY_MILITARY_AID_COMPLETE" collection="COLLECTION_OWNER" effect="EFFECT_DAE_COOPERATIVE_ATTACH_MODIFIER">
 		<String context="Name">LOC_DIPLOMACY_PROJECT_MILITARY_AID_NAME</String>
 		<Argument name="InitialPlayerAccept">BBM_BALANCE_PLAYER_DIPLOMACY_MILITARY_AID_INITIAL_PLAYER_ACCEPT</Argument>

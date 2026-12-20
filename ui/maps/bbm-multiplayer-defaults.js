@@ -36,14 +36,10 @@ import { applyBalanceSet } from '../setup/bbm-balance-rules.js';
 const log = createLogger('maps defaults');
 const SCREEN_TAG = "screen-mp-create-game";
 const REQUIRED_PARAMETERS = ["GameSpeeds", "Map", "MapSize"];
-const COMPETITIVE = "BBM_TURNTIMER_COMPETITIVE";
 const MULTIPLAYER_DEFAULTS = [
-	["TurnTimerType", COMPETITIVE],
 	["GameSpeeds", "GAMESPEED_ONLINE"],
 	["AgeCountdownTimer", "AGE_COUNTDOWN_LENGTH_NONE"],
 	["AgeTransitionSetting", "AGE_TRANSITION_SETTING_KEEP_MORE"],
-	["BBMPaceVictoryThresholdSet", "BBM_PACE_VICTORY_THRESHOLD_LOW"],
-	["BBMGameplayCrises", "BBM_GAMEPLAY_CRISES_OFF"],
 	["BBMGameplayCrisisTiming", "BBM_GAMEPLAY_CRISIS_TIMING_OFF"],
 	["Map", "{zatygolds-multiplayer-balance}maps/pangaea-ultima.js"],
 	["MapSize", "MAPSIZE_STANDARD"],

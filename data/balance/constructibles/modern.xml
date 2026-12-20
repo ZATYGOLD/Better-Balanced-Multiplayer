@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-
-<!-- Changes loaded in this Age only. -->
+<!-- Game Balance: constructible changes loaded in Modern only. -->
 <Database>
 
 	<GameModifiers>
-		<!-- Majapahit-->
+		<!-- Majapahit -->
 		<Delete ModifierId="MOD_MAJAPAHIT_PURA_RELIC"/>
+		<!-- Joseon: Seowon Science and Town Migrant (Unique Quarter modifiers are game-wide) -->
+		<Row ModifierId="BBM_BALANCE_SEOWON_SCIENCE_CONVERSION"/>
+		<Row ModifierId="BBM_BALANCE_SEOWON_TOWN_MIGRANT"/>
 	</GameModifiers>
 
 	<ConstructibleModifiers>
@@ -61,12 +63,8 @@
 		<Row ConstructibleType="BUILDING_PRINTING_HOUSE" YieldChangeId="BBMBalancePrintingHouseCultureProduction"/>
 	</Constructible_Adjacencies>
 
-	<!-- Joseon: Seowon Science and Town Migrant (Unique Quarter modifiers are game-wide). -->
-	<GameModifiers>
-		<Row ModifierId="BBM_BALANCE_SEOWON_SCIENCE_CONVERSION"/>
-		<Row ModifierId="BBM_BALANCE_SEOWON_TOWN_MIGRANT"/>
-	</GameModifiers>
 	<UniqueQuarterModifiers>
+		<!-- Joseon -->
 		<Row UniqueQuarterType="QUARTER_SEOWON" ModifierId="BBM_BALANCE_SEOWON_SCIENCE_CONVERSION"/>
 		<Row UniqueQuarterType="QUARTER_SEOWON" ModifierId="BBM_BALANCE_SEOWON_TOWN_MIGRANT"/>
 	</UniqueQuarterModifiers>

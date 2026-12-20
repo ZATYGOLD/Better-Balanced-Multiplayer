@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Pantheon founding records. -->
 <Database>
 	<!-- Every major player watches their own Pantheon-founding record. -->
 	<TraitModifiers>
@@ -24,5 +25,4 @@
 		<InsertOrIgnore TraitType="TRAIT_LEADER_MAJOR_CIV" ModifierId="BBM_BALANCE_RECORD_PANTHEON_20"/>
 	</TraitModifiers>
 </Database>
-
 

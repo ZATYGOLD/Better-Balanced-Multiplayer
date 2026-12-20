@@ -210,7 +210,7 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
 
 ### 0.7.7
 
-- Machiavelli: Il Principe gives +1 Influence per Age in Cities only (was every Settlement, Towns included) and +20% Influence towards Levy Troops.
+- Machiavelli: Il Principe gives +1 Influence per Age in Cities only (was every Settlement, Towns included) and +20% Influence toward Levy Troops.
 - Persia: Kara II no longer reduces Infantry Maintenance (was -2 Gold; -3 in the base game). Kara I already had no reduction.
 - Chola: Samayam no longer gives Influence for Trade Routes in Antiquity (was +1 per active Trade Route).
 - Chola: once a Kalam has moved or attacked this turn, it fights at about half strength: -18 / -20 / -23 on Ranged attacks and -15 / -18 / -20 when defending or bombarding (Tiers 1 / 2 / 3), so its second attack is weaker. A Kalam that hasn't moved or attacked fights at full strength.
@@ -229,10 +229,10 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
   - Confucian Academy: +10 Culture and +1 Happiness adjacency for Science Buildings. Printing House: +10 Science and +1 Production adjacency for Culture Buildings (base +9 each). Neither can be built in the Capital again.
   - Gwageo I / II give +3 Culture and Silhak +3 Science per Specialist (0.7.6: +2 / +3 and +3; base +1); Gwageo I costs -1 Happiness per Specialist (base -0.5).
   - Yangban Bureaucracy I / II: +2 / +4 Food and Production per Specialist on their Districts in Cities (base +1 / +2 on Districts with at least 2 / 3 Specialists).
-  - Yangbeobmiui I / II: +25% / +50% Gold towards purchasing Buildings in Towns. II gives +1 Culture per Population in the Capital and Cities with a Seowon (base +0.5) and -5% Culture in other Cities (base -10%).
+  - Yangbeobmiui I / II: +25% / +50% Gold toward purchasing Buildings in Towns. II gives +1 Culture per Population in the Capital and Cities with a Seowon (base +0.5) and -5% Culture in other Cities (base -10%).
   - Hermit Kingdom I / II: +0.5 / +1 Happiness per Population in the Capital and in Towns, and the same Gold per Population in the Capital (0.7.6: Happiness in all Cities).
 - Food Maintenance: Antiquity, Exploration and Modern Buildings (Unique Buildings included) cost 1, 2 and 3 Food maintenance. Palace, City Hall, Warehouse Buildings, Walls and Defensive Fortifications are exempt.
-- Tonga: stronger start bias toward Coast (20, base 15) and Reefs (5, base none).
+- Tonga: stronger start bias toward Coast (20, base 15) and aquatic features, Reefs included (5, base none).
 - Resources: Horses, Iron, Niter and Rubber give +4% Production toward their units per copy (was +3%). Oil gives +4% toward its units per copy (was +3%) and +12% toward Factories (was +10%). Resource List All's Rubber also gives +12% toward Factories (was +10%).
 - Mementos:
   - Ankus: +1 War Support only on wars you declare, and only while an Army Commander has at least 3 Commendations (was +1 on all wars).
@@ -254,6 +254,15 @@ Game Balance returns these civilizations to the base game:
 - Egypt: Gifts of Osiris gives +2 Production on Improvements and Districts on Navigable Rivers in every Age (was +1 per Age) and +1 Tourism from Wonders in Modern (was +2). Akhet I / II give +2 / +3 Food and Kemet I / II +2 / +3 Culture (were +1 / +2). The Medjay keeps its changes.
 - Chola: the Kalam's Combat Strength is back to 30 / 35 / 40, Ranged 35 / 40 / 45 and Bombard 30 / 35 / 40 (Tiers 1 / 2 / 3; were 5 lower).
 - Mughal: Paradise of Nations gives +100% Gold again (was +75%).
+
+Fixes and cleanup:
+
+- Resource List All: each player region is dealt only pool and other resources its land can hold, so no player loses a pool resource to a region without a fitting tile.
+- Lobby: starting again during the 1-second launch delay (an extra Spectator slot or a larger map size) no longer launches the game twice.
+- A failing BBM screen patch is logged and no longer stops the rest from loading.
+- Pause checks player connections every 250 ms (was 50 ms). The lobby text check is throttled on hover, and the turn 1 start-bias warning keeps one stored entry instead of one per game.
+- Genghis Khan's Cavalry maintenance no longer shows the Paiza memento's description.
+- Text: "toward" throughout, list endings and Unit capitalization made consistent, and the Antiquity Horses and Iron tooltips link Cavalry and Infantry Units like the Exploration ones.
 
 ### 0.7.6
 

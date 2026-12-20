@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: memento modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Garuda Statue: direct the celebration population to the Capital. -->
 	<Modifier id="BBM_BALANCE_MEMENTO_GARUDA_STATUE_CAPITAL" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="TRIGGER_CITY_ADJUST_POPULATION_ON_GOLDEN_AGE" run-once="false" permanent="true">

@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Pantheon carryover tags. -->
 <Database>
 	<!-- Narrative tags are native player state that Civ VII preserves across Ages. -->
 	<Types>
@@ -46,5 +47,4 @@
 		<InsertOrIgnore NarrativeTagType="BBM_BALANCE_NARRATIVE_TAG_PANTHEON_20"/>
 	</NarrativeTags>
 </Database>
-
 

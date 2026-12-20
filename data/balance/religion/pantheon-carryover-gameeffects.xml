@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Pantheon carryover modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Fresh wrappers are instantiated after each later Age database loads. -->
 	<Modifier id="BBM_BALANCE_CARRY_PANTHEON_1" collection="COLLECTION_OWNER" effect="EFFECT_ATTACH_MODIFIERS">

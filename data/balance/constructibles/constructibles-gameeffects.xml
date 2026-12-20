@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: building, wonder and improvement modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Wonders -->
 	<!-- Antiquity -->
@@ -127,7 +128,5 @@
 	<Modifier id="BBM_BALANCE_MOD_HERMITAGE_ARTIFACT_TOURISM" collection="COLLECTION_OWNER" effect="EFFECT_PLAYER_ACTIVATE_VICTORY_POINT_TRACKER" run-once="true" permanent="true">
 		<Argument name="TrackerName">BBM_BALANCE_VICTORY_TRACKER_HERMITAGE_ARTIFACTS</Argument>
 	</Modifier>
-
-
 
 </GameEffects>

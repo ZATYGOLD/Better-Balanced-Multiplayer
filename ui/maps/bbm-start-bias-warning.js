@@ -39,29 +39,31 @@ let trainAttempts = 0;
 
 /** The placement pass runs only in multiplayer, where the Map Options exist. */
 function placementApplied() {
-	try { return isMultiplayerGame() && Configuration.getMapValue(PLACEMENT_SETTING_KEY) != null; } catch (_) { return false; }
+	try { return isMultiplayerGame() && Configuration.getMapValue(PLACEMENT_SETTING_KEY) != null; } catch (e) { return false; }
 }
 
-function getValidationStorageKey() {
+const VALIDATION_STORAGE_KEY = "bbm-maps-start-validation";   // holds the last checked game's seeds only
+
+function validationGameId() {
 	try {
 		const mapSeed = Configuration.getMap()?.mapSeed ?? "unknown-map";
 		const gameSeed = Configuration.getGame()?.gameSeed ?? "unknown-game";
-		return `bbm-maps-start-validation-v5-${mapSeed}-${gameSeed}`;
-	} catch (_) {
+		return `${mapSeed}-${gameSeed}`;
+	} catch (e) {
 		return null;
 	}
 }
 
 function validationAlreadyCompleted() {
-	const key = getValidationStorageKey();
-	if (key == null) return false;
-	try { return localStorage.getItem(key) === "1"; } catch (_) { return false; }
+	const gameId = validationGameId();
+	if (gameId == null) return false;
+	try { return localStorage.getItem(VALIDATION_STORAGE_KEY) === gameId; } catch (e) { return false; }
 }
 
 function markValidationCompleted() {
-	const key = getValidationStorageKey();
-	if (key == null) return;
-	try { localStorage.setItem(key, "1"); } catch (_) { /* storage unavailable: the turn gate still applies */ }
+	const gameId = validationGameId();
+	if (gameId == null) return;
+	try { localStorage.setItem(VALIDATION_STORAGE_KEY, gameId); } catch (e) { /* storage unavailable: the turn gate still applies */ }
 }
 
 /** Generation accepts an adjacent lake when no ocean-coast start exists. */

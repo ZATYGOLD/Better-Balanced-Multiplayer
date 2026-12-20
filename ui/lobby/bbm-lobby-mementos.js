@@ -35,6 +35,7 @@ import { Decorator, createLogger } from '../shared/bbm-util.js';
 import { onSetupRevision, resolveString } from '../shared/bbm-setup.js';
 import { balancedTag, isBalancedText } from './bbm-lobby-balance-text.js';
 import { canEditMementos, openMementoPicker, usesLobbyPickers } from './bbm-memento-select.js';
+import { MEMENTO_NONE } from './bbm-memento-select-model.js';
 
 const log = createLogger('lobby mementos');
 const DROPDOWN_TAG = "leader-dropdown";
@@ -47,7 +48,6 @@ const PLUS_REM = 1.3;
 const SLOT_FRAME = { border: "0.0833rem solid #8c7e62", backgroundColor: "rgba(13, 15, 20, 0.6)" };
 const CLICK_INPUTS = new Set(["mousebutton-left", "touch-tap"]);
 const MEMENTO_PARAM_IDS = ["PlayerMementoMajorSlot", "PlayerMementoMinorSlot1"];
-const MEMENTO_NONE = "NONE";
 
 /** A slot's value as tooltip text: its name in bold, then what it does. */
 function mementoTooltip(value) {

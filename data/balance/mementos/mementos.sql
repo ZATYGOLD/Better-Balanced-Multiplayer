@@ -136,7 +136,7 @@ WHERE ModifierId IN (
 )
     AND Name = 'Amount';
 
--- Kite & Key: +30% Science towards Tech Masteries.
+-- Kite & Key: +30% Science toward Tech Masteries.
 UPDATE ModifierArguments SET Value = '30'
 WHERE ModifierId = 'MEMENTO_BENJAMIN_FRANKLIN_KITE_MODIFIER'
     AND Name = 'Percent';

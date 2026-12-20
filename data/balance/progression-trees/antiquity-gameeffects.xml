@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Antiquity tech and civic tree modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Iron Working mastery grants a Codex, like the other Antiquity masteries (the game's own Codex modifier is renamed by DLC). -->
 	<Modifier id="BBM_BALANCE_AQ_CODEX" collection="COLLECTION_OWNER" effect="EFFECT_GRANT_GREAT_WORK" run-once="true" permanent="true">

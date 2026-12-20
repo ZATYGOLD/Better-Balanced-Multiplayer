@@ -31,12 +31,11 @@ const PAUSE_MENU_MODE = "INTERFACEMODE_PAUSE_MENU";
 
 /** Tunable timings / thresholds. */
 const CONFIG = {
-	enabled: true,               // master switch (set false to fully disable the pause feature)
 	resumeCountdownSeconds: 5,   // length of the "UNPAUSING..." countdown
 	pollMs: 250,                 // tally / condition evaluation interval
 	convergenceDelayMs: 2000,    // wait for all clients to flag in before evaluating readiness
 	finalizeBackstopMs: 4000,    // fallback idle if the unpause event is missed
-	connectionWatchMs: 50        // how often to poll player connections for drops
+	connectionWatchMs: 250       // how often to poll player connections for drops
 };
 
 /**

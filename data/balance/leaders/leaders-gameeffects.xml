@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: leader modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Alexander -->
 	<Modifier id="BBM_BALANCE_ALEXANDER_WONDER_SETTLEMENT_YIELDS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
@@ -86,7 +87,6 @@
 	<Modifier id="BBM_BALANCE_GENGHIS_KHAN_CAV_UPKEEP" collection="COLLECTION_OWNER" effect="EFFECT_PLAYER_ADJUST_UNIT_MAINTENANCE_EFFICIENCY">
 		<Argument name="Amount" type="ScaleByGameAge" extra="100">1</Argument>
 		<Argument name="UnitTag">UNIT_CLASS_MOUNTED</Argument>
-		<String context="Description">LOC_MEMENTO_GENGHIS_KHAN_PAIZA_FUNCTIONAL_DESCRIPTION</String>
 	</Modifier>
 
 	<!-- Hatshepsut -->

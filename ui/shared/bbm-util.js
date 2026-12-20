@@ -74,7 +74,9 @@ function whenDefined(tag, callback) {
 			const callbacks = pendingDefinitions.get(name);
 			if (callbacks) {
 				pendingDefinitions.delete(name);
-				callbacks.forEach((fn) => fn(Controls.getDefinition(name)));
+				for (const fn of callbacks) {
+					try { fn(Controls.getDefinition(name)); } catch (e) { createLogger('util')(`${name} patch failed: ${e}`); }
+				}
 			}
 			return result;
 		});

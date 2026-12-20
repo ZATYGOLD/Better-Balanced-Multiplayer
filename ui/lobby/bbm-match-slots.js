@@ -58,6 +58,7 @@ const spectatorSlots = () => (spectatorEnabled && !sameValue(false, gameValue(SP
 
 let managed = false;
 let launching = false;
+let launchPending = false;   // a delayed launch is queued: further start calls are ignored
 
 /** The Match Type's Player Placement (a hidden setting, read from the map configuration). */
 function placement() {
@@ -197,6 +198,7 @@ wrapMethod(MPLobbyDataModel.prototype, "update", function (base, ...args) {
 
 const engineStartGame = Network.startGame;
 wrapMethod(Network, "startGame", (base, ...args) => {
+	if (launchPending) return undefined;
 	if (launching || !hostOfNewGame()) return base(...args);
 	let released = false;
 	let switched = false;
@@ -204,8 +206,10 @@ wrapMethod(Network, "startGame", (base, ...args) => {
 	try { switched = prepareLaunch(); } catch (e) { log(`launch size unchanged: ${e}`); }
 	if (!released && !switched) return base(...args);
 	launching = true;   // the lobby sync must not reopen the slots before the load
+	launchPending = true;
 	const players = participants();
 	setTimeout(() => {
+		launchPending = false;
 		try { holdPlayerCount(players); } catch (e) { log(`player count not held: ${e}`); }
 		base(...args);
 	}, LAUNCH_DELAY_MS);

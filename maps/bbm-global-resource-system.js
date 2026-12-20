@@ -204,22 +204,44 @@ function buildPlayerRegions() {
 	return regions;
 }
 
-/** Deal each region one option per pool (a different one from its dealt neighbors where possible) and OTHER_PER_REGION others. */
+/** A test of whether the region has a plot the named resource can take, cached per name. */
+function regionFit(region) {
+	const cache = new Map();
+	return (typeName) => {
+		if (!cache.has(typeName)) {
+			const resourceIndex = GameInfo.Resources.lookup(typeName)?.$index;
+			cache.set(typeName, resourceIndex != null && region.plots.some((plotIndex) => {
+				const { x, y } = GameplayMap.getLocationFromIndex(plotIndex);
+				return canPlace(x, y, resourceIndex);
+			}));
+		}
+		return cache.get(typeName);
+	};
+}
+
+/**
+ * Deal each region one option per pool that its land can take (a different one from its
+ * dealt neighbors where possible) and OTHER_PER_REGION others it can take.
+ */
 function dealRegionResources(regions) {
 	const dealt = regions.map(() => []);
+	const fits = regions.map(regionFit);
 	REGION_POOLS.forEach((pool, poolIndex) => {
 		let bag = [];
 		const label = `BBM MAPS pool ${poolIndex + 1}`;
 		regions.forEach((region, index) => {
 			if (bag.length === 0) bag = shuffleInPlace([...pool], label);
 			const taken = new Set([...region.neighbors].map((other) => dealt[other][poolIndex]));
-			const pick = bag.findIndex((name) => !taken.has(name));
-			dealt[index][poolIndex] = bag.splice(pick >= 0 ? pick : 0, 1)[0];
+			let pick = bag.findIndex((name) => !taken.has(name) && fits[index](name));
+			if (pick < 0) pick = bag.findIndex(fits[index]);
+			const outsideBag = pick < 0 ? pool.find(fits[index]) : undefined;
+			if (pick < 0 && outsideBag == null) pick = Math.max(0, bag.findIndex((name) => !taken.has(name)));
+			dealt[index][poolIndex] = outsideBag ?? bag.splice(pick, 1)[0];
 		});
 	});
 	regions.forEach((region, index) => {
 		const others = shuffleInPlace([...OTHER_REGION_RESOURCES], `BBM MAPS region ${region.playerId} other resources`);
-		dealt[index].push(...others.slice(0, OTHER_PER_REGION));
+		dealt[index].push(...others.filter(fits[index]).slice(0, OTHER_PER_REGION));
 		console.log(`BBM resources: player=${region.playerId} tiles=${region.plots.length} copies=${region.copies} identity=${dealt[index].join(",")}`);
 	});
 	return dealt.map(resolveResourceTypes);
@@ -713,10 +735,7 @@ function stockIslands(startPlots) {
 	for (const island of collectIslands()) {
 		if (island.some((plotIndex) => startPlots.has(plotIndex))) continue;
 		islands++;
-		const present = island.filter((plotIndex) => {
-			const { x, y } = GameplayMap.getLocationFromIndex(plotIndex);
-			return GameplayMap.getResourceType(x, y) !== ResourceTypes.NO_RESOURCE;
-		}).length;
+		const present = island.filter(hasResource).length;
 		let needed = ISLAND_RESOURCES - present;
 		for (const plotIndex of shuffleInPlace([...island], "BBM MAPS island resources")) {
 			if (needed <= 0) break;

@@ -1,15 +1,15 @@
 -- Aksum
 UPDATE ModifierArguments
-SET value=2
-WHERE name='Amount' AND ModifierId='AKSUM_SYNCRETISM_EXPLORATION_TRADE_ROUTE_PRODUCTION';
+SET Value=2
+WHERE Name='Amount' AND ModifierId='AKSUM_SYNCRETISM_EXPLORATION_TRADE_ROUTE_PRODUCTION';
 UPDATE ModifierArguments
-SET value=3
-WHERE name='Amount' AND ModifierId='AKSUM_SYNCRETISM_MODERN_TRADE_ROUTE_PRODUCTION';
+SET Value=3
+WHERE Name='Amount' AND ModifierId='AKSUM_SYNCRETISM_MODERN_TRADE_ROUTE_PRODUCTION';
 
 -- Assyria
 UPDATE ModifierArguments
-SET value=3
-WHERE name='Amount' AND ModifierId='GIRRU_MOD_COMBAT';
+SET Value=3
+WHERE Name='Amount' AND ModifierId='GIRRU_MOD_COMBAT';
 
 -- Babylon
 -- Remove its Settlement Limit penalty in every Age.
@@ -18,16 +18,16 @@ WHERE TraitType='TRAIT_BABYLON_ABILITY' AND ModifierId='TRAIT_LESS_SETTLEMENT_CA
 
 -- Greece
 UPDATE ModifierArguments
-SET value=3
-WHERE name='Amount' AND ModifierId='MOD_GREECE_ACROPOLIS_PARTHENON_GOLD_PER_SUZERAIN';
+SET Value=3
+WHERE Name='Amount' AND ModifierId='MOD_GREECE_ACROPOLIS_PARTHENON_GOLD_PER_SUZERAIN';
 
 -- Han
 UPDATE ModifierArguments
-SET value=2
-WHERE name='Amount' AND ModifierId='HAN_SYNCRETISM_EXPLORATION_MOD_SCIENCE_PER_TRADITION';
+SET Value=2
+WHERE Name='Amount' AND ModifierId='HAN_SYNCRETISM_EXPLORATION_MOD_SCIENCE_PER_TRADITION';
 UPDATE ModifierArguments
-SET value=3
-WHERE name='Amount' AND ModifierId='HAN_SYNCRETISM_MODERN_MOD_SCIENCE_PER_TRADITION';
+SET Value=3
+WHERE Name='Amount' AND ModifierId='HAN_SYNCRETISM_MODERN_MOD_SCIENCE_PER_TRADITION';
 
 -- Persia
 -- Kara I and II: no Infantry Maintenance reduction.
@@ -54,27 +54,28 @@ UPDATE ModifierArguments
 SET Value=-1
 WHERE Name='Amount' AND ModifierId='TRAIT_MOD_KSEKAM_CHAMNON_CITY_HAPPINESS_PENALTY';
 UPDATE ModifierArguments
-SET value='YIELD_GOLD, YIELD_SCIENCE'
-WHERE name='YieldType' AND ModifierId='KHMER_SYNCRETISM_WORKER_GOLD';
+SET Value='YIELD_GOLD, YIELD_SCIENCE'
+WHERE Name='YieldType' AND ModifierId='KHMER_SYNCRETISM_WORKER_GOLD';
 UPDATE ModifierArguments
-SET value='YIELD_GOLD, YIELD_SCIENCE'
-WHERE name='YieldType' AND ModifierId='KHMER_SYNCRETISM_WORKER_SCIENCE';
+SET Value='YIELD_GOLD, YIELD_SCIENCE'
+WHERE Name='YieldType' AND ModifierId='KHMER_SYNCRETISM_WORKER_SCIENCE';
 
 -- Silla
--- Alliance Trade Routes: Silla keeps its share, the Ally gets less.
+-- Alliance Trade Routes: Silla's and the Ally's shares are reduced.
 UPDATE ModifierArguments
-SET value='50'
-WHERE name='SelfPercent' AND ModifierId='STRATEGIC_ALLIES_MOD_ALLIANCE_ROUTE_YIELDS';
+SET Value='50'
+WHERE Name='SelfPercent' AND ModifierId='STRATEGIC_ALLIES_MOD_ALLIANCE_ROUTE_YIELDS';
 UPDATE ModifierArguments
-SET value='15'
-WHERE name='OtherPercent' AND ModifierId IN ('STRATEGIC_ALLIES_MOD_ALLIANCE_ROUTE_YIELDS', 'THE_GOLDEN_ROAD_MOD_ALLIANCE_ROUTE_YIELDS');
+SET Value='15'
+WHERE Name='OtherPercent' AND ModifierId IN ('STRATEGIC_ALLIES_MOD_ALLIANCE_ROUTE_YIELDS', 'THE_GOLDEN_ROAD_MOD_ALLIANCE_ROUTE_YIELDS');
 UPDATE ModifierArguments
-SET value='25'
-WHERE name='OtherPercent' AND ModifierId='THE_GOLDEN_ROAD_II_MOD_ALLIANCE_ROUTE_YIELDS';
+SET Value='25'
+WHERE Name='OtherPercent' AND ModifierId='THE_GOLDEN_ROAD_II_MOD_ALLIANCE_ROUTE_YIELDS';
 
 -- Tonga
 -- Start bias: Coast 20 (base 15), Reefs and other aquatic Features 5 (base none).
-UPDATE StartBiasTerrains SET Score = 20
+UPDATE StartBiasTerrains
+SET Score = 20
 WHERE CivilizationType = 'CIVILIZATION_TONGA'
     AND TerrainType = 'TERRAIN_COAST';
 

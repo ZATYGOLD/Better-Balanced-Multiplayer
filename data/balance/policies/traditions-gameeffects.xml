@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Tradition modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Gaul: Terror Cimbricus uses a separate -1 Fear effect so other Fear sources remain unchanged. -->
 	<Modifier id="BBM_BALANCE_TERROR_CIMBRICUS_MOD_ABILITY_FEAR" collection="COLLECTION_PLAYER_UNITS" effect="EFFECT_UNIT_ADJUST_ABILITY">
@@ -281,7 +282,6 @@
 		<String context="Description">LOC_TRADITION_CIVIL_ENGINEERING_DESCRIPTION</String>
 	</Modifier>
 
-
 	<!-- Policy Cards -->
 	<Modifier id="BBM_BALANCE_EXPEDITIONS_EXPLORER_MOVEMENT" collection="COLLECTION_PLAYER_UNITS" effect="EFFECT_UNIT_ADJUST_MOVEMENT">
 		<SubjectRequirements>
@@ -378,8 +378,6 @@
 		<Argument name="Amount">10</Argument>
 		<String context="Description">LOC_TRADITION_COLLECTIVIZATION_DESCRIPTION</String>
 	</Modifier>
-
-
 
 <!-- Antiquity -->
 	<!-- Assyria -->

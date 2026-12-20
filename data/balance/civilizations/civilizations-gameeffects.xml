@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: civilization modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Exploration Trade Outposts -->
 	<Modifier id="BBM_BALANCE_TOWN_TRADE_PROJECT" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_UNLOCK_PROJECT">
@@ -7,8 +8,6 @@
 		</SubjectRequirements>
 		<Argument name="ProjectType">PROJECT_TOWN_TRADE</Argument>
 	</Modifier>
-
-
 
 	<!-- Greece -->
 	<Modifier id="BBM_BALANCE_TRAIT_MOD_DEMOKRATIA_CULTURE_ENDEAVOR_TOT_MO" collection="COLLECTION_OWNER" effect="EFFECT_DIPLOMACY_ADJUST_YIELD_PER_PLAYER_INVOLVED_ACTION">
@@ -186,7 +185,7 @@
 		<Argument name="YieldType">YIELD_DIPLOMACY</Argument>
 		<Argument name="Amount">1</Argument>
 	</Modifier>
-	<!-- Great Britan -->
+	<!-- Great Britain -->
 	<Modifier id="BBM_BALANCE_GB_MODERN_COASTAL_BUILDING_SCIENCE_A" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
 		<SubjectRequirements>
 			<Requirement type="REQUIREMENT_PLOT_ADJACENT_TO_COAST"/>

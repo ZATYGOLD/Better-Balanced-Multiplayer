@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Modern government modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Authoritarianism. -->
 	<Modifier id="BBM_BALANCE_AUTHORITARIANISM_CONQUEST_YIELDS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD"><SubjectRequirements><Requirement type="REQUIREMENT_PLAYER_HAS_GOVERNMENT"><Argument name="GovernmentType">GOVERNMENT_AUTHORITARIANISM</Argument></Requirement><Requirement type="REQUIREMENT_CITY_CONQUERED_ANY_AGE"/></SubjectRequirements><Argument name="YieldType">YIELD_FOOD, YIELD_GOLD</Argument><Argument name="Amount">5</Argument><Argument name="Tooltip">LOC_GOVERNMENT_AUTHORITARIANISM_NAME</Argument></Modifier>

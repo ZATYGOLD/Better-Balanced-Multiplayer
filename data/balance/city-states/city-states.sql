@@ -104,19 +104,19 @@ WHERE ConstructibleType = 'IMPROVEMENT_SAQIYA';
 
 -- Modern: Open-Air Museum and Abattoir.
 INSERT OR IGNORE INTO Adjacency_YieldChanges (ID, Age, YieldType, YieldChange, TilesRequired, AdjacentBiome)
-SELECT 'BBM_BALANCE_OpenAirMuseumGrasslandProduction', 'AGE_MODERN', 'YIELD_PRODUCTION', 1, 1, 'BIOME_GRASSLAND'
+SELECT 'BBMBalanceOpenAirMuseumGrasslandProduction', 'AGE_MODERN', 'YIELD_PRODUCTION', 1, 1, 'BIOME_GRASSLAND'
 WHERE EXISTS (SELECT 1 FROM Constructibles WHERE ConstructibleType = 'IMPROVEMENT_OPEN_AIR_MUSEUM');
 
 INSERT OR IGNORE INTO Adjacency_YieldChanges (ID, Age, YieldType, YieldChange, TilesRequired, AdjacentBiome)
-SELECT 'BBM_BALANCE_OpenAirMuseumPlainsProduction', 'AGE_MODERN', 'YIELD_PRODUCTION', 1, 1, 'BIOME_PLAINS'
+SELECT 'BBMBalanceOpenAirMuseumPlainsProduction', 'AGE_MODERN', 'YIELD_PRODUCTION', 1, 1, 'BIOME_PLAINS'
 WHERE EXISTS (SELECT 1 FROM Constructibles WHERE ConstructibleType = 'IMPROVEMENT_OPEN_AIR_MUSEUM');
 
 INSERT OR IGNORE INTO Constructible_Adjacencies (ConstructibleType, YieldChangeId)
-SELECT 'IMPROVEMENT_OPEN_AIR_MUSEUM', 'BBM_BALANCE_OpenAirMuseumGrasslandProduction'
+SELECT 'IMPROVEMENT_OPEN_AIR_MUSEUM', 'BBMBalanceOpenAirMuseumGrasslandProduction'
 WHERE EXISTS (SELECT 1 FROM Constructibles WHERE ConstructibleType = 'IMPROVEMENT_OPEN_AIR_MUSEUM');
 
 INSERT OR IGNORE INTO Constructible_Adjacencies (ConstructibleType, YieldChangeId)
-SELECT 'IMPROVEMENT_OPEN_AIR_MUSEUM', 'BBM_BALANCE_OpenAirMuseumPlainsProduction'
+SELECT 'IMPROVEMENT_OPEN_AIR_MUSEUM', 'BBMBalanceOpenAirMuseumPlainsProduction'
 WHERE EXISTS (SELECT 1 FROM Constructibles WHERE ConstructibleType = 'IMPROVEMENT_OPEN_AIR_MUSEUM');
 
 DELETE FROM ConstructibleModifiers

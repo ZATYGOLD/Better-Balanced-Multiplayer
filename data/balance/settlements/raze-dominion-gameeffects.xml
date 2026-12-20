@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: razing milestone modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Each milestone needs a unique permanent modifier instance; reusing one
 	     ModifierId causes every reward after the first to be ignored. -->

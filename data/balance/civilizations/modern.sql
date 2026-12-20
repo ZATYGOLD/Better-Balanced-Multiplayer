@@ -1,7 +1,7 @@
 -- French
 UPDATE ModifierArguments
 SET Value='25'
-WHERE Name='PercentCost' AND ModifierId='STYLE_EMPIRE_I_MOD_CULTURE_ON_BUILDING_CREATED' AND type='ScaleByGameSpeed';
+WHERE Name='PercentCost' AND ModifierId='STYLE_EMPIRE_I_MOD_CULTURE_ON_BUILDING_CREATED' AND Type='ScaleByGameSpeed';
 
 UPDATE ModifierArguments
 SET Value='50'

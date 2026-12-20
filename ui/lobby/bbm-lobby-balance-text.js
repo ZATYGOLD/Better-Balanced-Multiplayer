@@ -56,7 +56,7 @@ let nextCheck = 0;
 const copies = new Map();   // tag -> its copy's tag, or null
 
 /** Reads whether the balanced text applies (a multiplayer setup with Game Balance Multiplayer); logs each change. */
-function isBalancedText() {
+function readBalancedText() {
 	nextCheck = Date.now() + CHECK_MS;
 	let value = null;
 	let balanced = false;
@@ -66,8 +66,8 @@ function isBalancedText() {
 	return balanced;
 }
 
-/** isBalancedText, read again at most every CHECK_MS (Locale runs it on every call). */
-const balancedNow = () => (Date.now() >= nextCheck ? isBalancedText() : active);
+/** Whether the balanced text applies, read again at most every CHECK_MS (Locale and tooltips run it on every call). */
+const isBalancedText = () => (Date.now() >= nextCheck ? readBalancedText() : active);
 
 /** A tag's copy when it has one; anything else unchanged. Each tag is looked up once. */
 function copyOf(value) {
@@ -82,14 +82,14 @@ function copyOf(value) {
 }
 
 /** The tag to show: its copy while the balanced text applies, else the tag itself. */
-const balancedTag = (value) => (balancedNow() ? copyOf(value) : value);
+const balancedTag = (value) => (isBalancedText() ? copyOf(value) : value);
 
 /** Wraps the Locale methods; returns what took, for the load log. */
 function wrapLocale() {
 	return LOCALE_METHODS.map((name) => {
 		const base = gameLocale[name];
 		if (typeof base !== "function") return `${name} missing`;
-		const wrapper = (text, ...args) => (balancedNow() ? base.call(Locale, copyOf(text), ...(args.length ? args.map(copyOf) : args)) : base.call(Locale, text, ...args));
+		const wrapper = (text, ...args) => (isBalancedText() ? base.call(Locale, copyOf(text), ...(args.length ? args.map(copyOf) : args)) : base.call(Locale, text, ...args));
 		try { Locale[name] = wrapper; } catch (e) { /* read-only */ }
 		const descriptor = Object.getOwnPropertyDescriptor(Locale, name);
 		if (Locale[name] !== wrapper && descriptor?.configurable) {

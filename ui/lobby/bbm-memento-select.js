@@ -98,7 +98,7 @@ function backdrop() {
 }
 
 const MementoPicker = () => {
-	log(`opening on slot ${openingSlot?.ID ? GameSetup.resolveString(openingSlot.ID) : "none"}`);
+	log(`opening on slot ${openingSlot ?? "none"}`);
 	const model = createLobbyMementoModel(openingSlot);
 	log(`${model.slots.length} slots, ${model.mementos.length} mementos`);
 	onCleanup(onSetupRevision("memento picker", () => (canEditMementos() ? model.refresh() : close())));

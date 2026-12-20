@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Pantheon founding record modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Current official content uses this gossip requirement to identify a player's chosen Pantheon. -->
 	<Modifier id="BBM_BALANCE_RECORD_PANTHEON_1" collection="COLLECTION_OWNER" effect="EFFECT_PLAYER_GRANT_NARRATIVE_TAG" run-once="false" permanent="true">

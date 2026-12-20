@@ -130,4 +130,4 @@ function createLobbyMementoModel(slotParam = null) {
 	return { slots, mementos, selectedSlot, setSelectedSlot, equipMemento, clearAllNew, fulltextSearch, refresh };
 }
 
-export { createLobbyMementoModel };
+export { MEMENTO_NONE, createLobbyMementoModel };

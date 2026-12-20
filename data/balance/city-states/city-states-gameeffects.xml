@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: City-State bonus modifiers. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Yakhchal: +1% Growth Rate in its settlement. -->
 	<Modifier id="BBM_BALANCE_MOD_ICE_HOUSE_GROWTH" collection="COLLECTION_OWNER" effect="EFFECT_CITY_ADJUST_GROWTH">

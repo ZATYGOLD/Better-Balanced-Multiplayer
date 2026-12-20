@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Pangaea Ultima: island resources. -->
 <Database>
 	<!-- Pangaea Ultima: islands turn to Treasure resources in Exploration, like the game's own Pangaea. -->
 	<MapIslandBehavior>

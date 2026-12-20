@@ -53,7 +53,7 @@ import PauseCountdownOverlay from './bbm-pause-overlay.js';
 import BBMNet from './bbm-pause-net.js';
 
 const STATE = { IDLE: "idle", PAUSED: "paused", COUNTDOWN: "countdown" };
-const log = createLogger("pause");
+const log = createLogger('pause');
 const MENU_INJECT_RETRIES = 20;
 const MENU_INJECT_INTERVAL_MS = 50;
 
@@ -131,7 +131,6 @@ const GAME_PAUSE_CAPTIONS = ["LOC_UI_MP_PAUSE", "LOC_UI_MP_RESUME"];
 class MultiplayerPauseManager {
 	// --- runtime state ---
 	state = STATE.IDLE;
-	isMultiplayer = false;
 	iHoldFlag = false;          // does THIS client hold a want-pause flag?
 	finalizing = false;         // countdown finished, releasing our flag
 	pauseStart = 0;
@@ -460,7 +459,6 @@ class MultiplayerPauseManager {
 
 	// ======================= Synchronized state machine ========================
 	onGamePauseStateChanged(data) {
-		if (!this.isMultiplayer) return;
 		this.iHoldFlag = this.localWantsPause();   // the game's Pause / Resume button may have toggled it
 		const paused = !!data && Number(data.data) === 1;
 		if (paused) {
@@ -600,17 +598,10 @@ class MultiplayerPauseManager {
 		this.startMenuListener();
 	}
 
-	// ============ Disconnect protection (no AI takeover) - THREE LAYERS =========
-	// The single most important guarantee: when a human drops, the game must be
-	// paused BEFORE the AI takes their turn. A UI mod cannot run code inside the
-	// engine's AI turn-processing, so we defend at every UI hook the engine gives
-	// us, all funnelling into requestDisconnectPause():
-	//   1. The "MultiplayerPostPlayerDisconnected" event (reactive).
-	//   2. A connection watchdog that polls Network.isPlayerConnected (proactive,
-	//      catches drops even if the event is late or missed).
-	//   3. A turn-activation guard: at the instant ANY turn begins, if a human is
-	//      disconnected we pause first - this is the exact moment the engine would
-	//      otherwise hand the absent player's turn to the AI.
+	// ================== Disconnect protection (no AI takeover) ==================
+	// A dropped human must be paused for before the AI takes their turn. Three
+	// hooks lead to requestDisconnectPause(): the disconnect event, a connection
+	// watchdog (in case the event is late or missed) and a guard as each turn begins.
 
 	/**
 	 * True if any monitored human slot is disconnected AND has not been
@@ -636,7 +627,6 @@ class MultiplayerPauseManager {
 
 	// Layer 1 - engine disconnect event.
 	onPlayerDisconnected(data) {
-		if (!this.isMultiplayer) return;
 		let id = null;
 		try { id = data && (data.player ?? data.playerID ?? data.data ?? null); } catch (e) {}
 		let name = "";
@@ -698,7 +688,6 @@ class MultiplayerPauseManager {
 	 * host's controls appear, and refresh every client's hint text.
 	 */
 	onHostMigrated(data) {
-		if (!this.isMultiplayer) return;
 		const reason = Locale.compose(LOC.hostChanged);
 		if (this.state === STATE.IDLE) this.requestDisconnectPause(reason);
 		else this.pauseReason = reason;
@@ -710,7 +699,6 @@ class MultiplayerPauseManager {
 
 	// Layer 3 - turn-activation guard (the moment of AI takeover).
 	onTurnActivated() {
-		if (!this.isMultiplayer) return;
 		this.watchParticipants();
 		if (this.state !== STATE.IDLE) return;
 		if (this.disconnectedHumanExists()) {
@@ -730,9 +718,7 @@ class MultiplayerPauseManager {
 		});
 	}
 	onReady() {
-		if (CONFIG.enabled === false) return;
-		this.isMultiplayer = isMultiplayerGame();
-		if (!this.isMultiplayer) return;
+		if (!isMultiplayerGame()) return;
 		InputFilterManager.allowFilters = true;
 		this.injectStyles();
 		this.overlay.build();

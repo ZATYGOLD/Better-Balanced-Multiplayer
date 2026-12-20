@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <!-- Civilization changes loaded in this Age (every civilization, not only this Age's). -->
 <Database>
 	<TraitModifiers>
@@ -21,13 +20,12 @@
 		<Row TraitType="TRAIT_SENGOKU_ABILITY" ModifierId="BBM_BALANCE_SENGOKU_MOD_COMMANDER_XP_CULTURE"/>
 		<Row TraitType="TRAIT_SENGOKU_ABILITY" ModifierId="BBM_BALANCE_SENGOKU_MOD_COMMANDER_XP_SCIENCE"/>
 
-
-		<!-- Modern-->
+		<!-- Modern -->
 		<!-- Qajar -->
 		<Delete TraitType="TRAIT_QAJAR_ABILITY" ModifierId="MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_AQ" />
 		<Row TraitType="TRAIT_QAJAR_ABILITY" ModifierId="BBM_BALANCE_MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_AQ" />
 		<Row TraitType="TRAIT_QAJAR_ABILITY" ModifierId="BBM_BALANCE_MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_AQ_CAPITAL" />
-		<!-- Russa -->
+		<!-- Russia -->
 		<Delete TraitType="TRAIT_RUSSIA_ABILITY" ModifierId="PROSVESHCHENIE_CITY_YIELDS"/>
 		<Row TraitType="TRAIT_RUSSIA_ABILITY" ModifierId="BBM_BALANCE_PROSVESHCHENIE_QUARTER_YIELDS"/>
 		<Delete ModifierId="PROSVESHCHENIE_TOWN_FOOD"/>

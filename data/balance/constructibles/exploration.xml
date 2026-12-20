@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-
-<!-- Changes loaded in this Age only. -->
+<!-- Game Balance: constructible changes loaded in Exploration only. -->
 <Database>
 	<Constructible_GreatWorks>
 		<Row ConstructibleType="BUILDING_ROYAL_LIBRARY" GreatWorkSlotType="GREATWORKSLOT_ANY" NumSlots="2"/>

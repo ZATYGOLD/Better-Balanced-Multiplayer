@@ -78,11 +78,9 @@ function getPlayerStrictStartBias(playerId) {
 	return bias;
 }
 
-const adjacentLocations = (x, y) => adjacentPlots({ x, y });
-
 /** Adjacent ocean-connected water; navigable rivers and lakes do not count. */
 function isOceanAccess(x, y) {
-	return adjacentLocations(x, y).some((location) => {
+	return adjacentPlots({ x, y }).some((location) => {
 		if (GameplayMap.isNavigableRiver(location.x, location.y)) return false;
 		if (!GameplayMap.getAreaIsWater(location.x, location.y)) return false;
 		const areaId = GameplayMap.getAreaId(location.x, location.y);
@@ -108,25 +106,25 @@ function isFloodplain(x, y) {
 }
 
 function adjacentToNavigableRiver(x, y) {
-	return adjacentLocations(x, y).some((location) => GameplayMap.isNavigableRiver(location.x, location.y));
+	return adjacentPlots({ x, y }).some((location) => GameplayMap.isNavigableRiver(location.x, location.y));
 }
 
 function adjacentToLake(x, y) {
-	return adjacentLocations(x, y).some((location) => GameplayMap.isLake(location.x, location.y));
+	return adjacentPlots({ x, y }).some((location) => GameplayMap.isLake(location.x, location.y));
 }
 
 function adjacentToMountain(x, y) {
-	return adjacentLocations(x, y).some((location) => GameplayMap.isMountain(location.x, location.y));
+	return adjacentPlots({ x, y }).some((location) => GameplayMap.isMountain(location.x, location.y));
 }
 
 function adjacentToVolcano(x, y) {
 	volcanoIndex ??= GameInfo.Features.lookup("FEATURE_VOLCANO")?.$index ?? -1;
 	if (volcanoIndex < 0) return false;
-	return adjacentLocations(x, y).some((location) => GameplayMap.getFeatureType(location.x, location.y) === volcanoIndex);
+	return adjacentPlots({ x, y }).some((location) => GameplayMap.getFeatureType(location.x, location.y) === volcanoIndex);
 }
 
 function adjacentToNaturalWonder(x, y) {
-	return adjacentLocations(x, y).some((location) => GameplayMap.isNaturalWonder(location.x, location.y));
+	return adjacentPlots({ x, y }).some((location) => GameplayMap.isNaturalWonder(location.x, location.y));
 }
 
 function withinFloodplains(x, y, radius) {

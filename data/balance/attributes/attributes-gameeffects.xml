@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Attribute tree modifiers in every Age. -->
 <GameEffects xmlns="GameEffects">
 	<!-- Diplomatic: Influence per Age in every City. -->
 	<Modifier id="BBM_BALANCE_MOD_ATTRIBUTE_POLITICAL_CITY_INFLUENCE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">

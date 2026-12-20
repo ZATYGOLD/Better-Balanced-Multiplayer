@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Pantheon changes. -->
 <Database>
 	<!-- Reworked Pantheons. Custom modifier IDs keep the base effects from also applying. -->
 	<BeliefModifiers>

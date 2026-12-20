@@ -5,11 +5,11 @@
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_CAMELS_TOOLTIP"><Text>+2 [icon:RADIAL_RESOURCES] Resource Capacity.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_CLAY_TOOLTIP"><Text>+1 [icon:YIELD_PRODUCTION] Production on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_LIMESTONE_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward [icon:WONDER] Wonders.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_HARDWOOD_TOOLTIP"><Text>+3% [icon:YIELD_PRODUCTION] Production toward Naval and Civilian units.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_SALT_TOOLTIP"><Text>+15% [icon:YIELD_PRODUCTION] Production toward all units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_HARDWOOD_TOOLTIP"><Text>+3% [icon:YIELD_PRODUCTION] Production toward Naval and Civilian Units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_SALT_TOOLTIP"><Text>+15% [icon:YIELD_PRODUCTION] Production toward all Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_RICE_TOOLTIP"><Text>+2 [icon:YIELD_FOOD] Food in all Settlements.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_TURTLES_TOOLTIP"><Text>+1 [icon:YIELD_CULTURE] Culture on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_NITER_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Ranged and Siege units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_NITER_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Ranged and Siege Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_JADE_TOOLTIP"><Text>+10% [icon:YIELD_GOLD] Gold.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_MARBLE_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_PITCH_TOOLTIP"><Text>+1 [icon:YIELD_GOLD] Gold on Buildings adjacent to Coast.</Text></Row>
@@ -17,8 +17,8 @@
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_COWRIE_TOOLTIP"><Text>+4 [icon:YIELD_GOLD] Gold in [icon:YIELD_CITIES] Cities or +2 [icon:YIELD_SCIENCE] Science in [icon:YIELD_TOWNS] Towns.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_CRABS_TOOLTIP"><Text>+1 [icon:YIELD_FOOD] Food on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_FISH_TOOLTIP"><Text>+3 [icon:YIELD_FOOD] Food.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_HORSES_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Cavalry units.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_IRON_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Infantry units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_HORSES_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Cavalry Units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_IRON_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Infantry Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_HIDES_TOOLTIP"><Text>+3 [icon:YIELD_PRODUCTION] Production.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_PEARLS_TOOLTIP"><Text>+2 [icon:YIELD_HAPPINESS] Happiness in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital; +4 [icon:YIELD_HAPPINESS] Happiness in any other [icon:YIELD_CITIES] City.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_ANT_RESOURCE_TIN_TOOLTIP"><Text>+2 [icon:YIELD_PRODUCTION] Production in [icon:YIELD_CITIES] Cities; +4 [icon:YIELD_PRODUCTION] Production in [icon:YIELD_TOWNS] Towns.</Text></Row>
@@ -53,11 +53,11 @@
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_CAMELS_TOOLTIP"><Text>+2 [icon:RADIAL_RESOURCES] Resource Capacity.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_CLAY_TOOLTIP"><Text>+1 [icon:YIELD_PRODUCTION] Production on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_LIMESTONE_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward [icon:WONDER] Wonders.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_HARDWOOD_TOOLTIP"><Text>+3% [icon:YIELD_PRODUCTION] Production toward Naval and Civilian units.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_SALT_TOOLTIP"><Text>+15% [icon:YIELD_PRODUCTION] Production toward all units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_HARDWOOD_TOOLTIP"><Text>+3% [icon:YIELD_PRODUCTION] Production toward Naval and Civilian Units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_SALT_TOOLTIP"><Text>+15% [icon:YIELD_PRODUCTION] Production toward all Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_RICE_TOOLTIP"><Text>+2 [icon:YIELD_FOOD] Food in all Settlements.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_TURTLES_TOOLTIP"><Text>+1 [icon:YIELD_CULTURE] Culture on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_NITER_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Ranged and Siege units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_NITER_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Ranged and Siege Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_JADE_TOOLTIP"><Text>+10% [icon:YIELD_GOLD] Gold.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_MARBLE_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_PITCH_TOOLTIP"><Text>+1 [icon:YIELD_GOLD] Gold on Buildings adjacent to Coast.</Text></Row>
@@ -65,8 +65,8 @@
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_COWRIE_TOOLTIP"><Text>+5 [icon:YIELD_GOLD] Gold in [icon:YIELD_CITIES] Cities or +3 [icon:YIELD_SCIENCE] Science in [icon:YIELD_TOWNS] Towns.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_CRABS_TOOLTIP"><Text>+2 [icon:YIELD_FOOD] Food on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_FISH_TOOLTIP"><Text>+5 [icon:YIELD_FOOD] Food.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_HORSES_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Cavalry units.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_IRON_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Infantry units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_HORSES_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Cavalry Units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_IRON_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Infantry Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_HIDES_TOOLTIP"><Text>+4 [icon:YIELD_PRODUCTION] Production.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_PEARLS_TOOLTIP"><Text>+3 [icon:YIELD_HAPPINESS] Happiness in Homeland [icon:YIELD_CITIES] Cities; +6 [icon:YIELD_HAPPINESS] Happiness in Distant Land [icon:YIELD_CITIES] Cities.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_EXP_RESOURCE_TIN_TOOLTIP"><Text>+3 [icon:YIELD_PRODUCTION] Production and +3 [icon:YIELD_GOLD] Gold.</Text></Row>
@@ -101,15 +101,15 @@
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_CAMELS_TOOLTIP"><Text>+2 [icon:RADIAL_RESOURCES] Resource Capacity.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_CLAY_TOOLTIP"><Text>+1 [icon:YIELD_PRODUCTION] Production on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_LIMESTONE_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward [icon:WONDER] Wonders.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_HARDWOOD_TOOLTIP"><Text>+3% [icon:YIELD_PRODUCTION] Production toward Naval and Civilian units.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_SALT_TOOLTIP"><Text>+15% [icon:YIELD_PRODUCTION] Production toward all units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_HARDWOOD_TOOLTIP"><Text>+3% [icon:YIELD_PRODUCTION] Production toward Naval and Civilian Units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_SALT_TOOLTIP"><Text>+15% [icon:YIELD_PRODUCTION] Production toward all Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_RICE_TOOLTIP"><Text>+2 [icon:YIELD_FOOD] Food in all Settlements.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_TURTLES_TOOLTIP"><Text>+1 [icon:YIELD_CULTURE] Culture on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_NITER_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Ranged and Siege units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_NITER_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Ranged and Siege Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_JADE_TOOLTIP"><Text>+10% [icon:YIELD_GOLD] Gold.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_MARBLE_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_PITCH_TOOLTIP"><Text>+1 [icon:YIELD_GOLD] Gold on Buildings adjacent to Coast.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_COTTON_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward Land units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_COTTON_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward Land Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_COWRIE_TOOLTIP"><Text>+8 [icon:YIELD_GOLD] Gold in [icon:YIELD_CITIES] Cities or +4 [icon:YIELD_SCIENCE] Science in [icon:YIELD_TOWNS] Towns. Settlements with a [icon:BUILDING_PORT] Port receive both.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_CRABS_TOOLTIP"><Text>+3 [icon:YIELD_FOOD] Food on [icon:YIELD_WAREHOUSE] Warehouse Buildings.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_FISH_TOOLTIP"><Text>+8 [icon:YIELD_FOOD] Food in Settlements with a [icon:BUILDING_PORT] Port; +4 [icon:YIELD_FOOD] Food in any other Settlement.</Text></Row>
@@ -124,7 +124,7 @@
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_WILD_GAME_TOOLTIP"><Text>+4 [icon:YIELD_FOOD] Food in [icon:YIELD_CITIES] Cities; +8 [icon:YIELD_FOOD] Food in [icon:YIELD_TOWNS] Towns.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_WOOL_TOOLTIP"><Text>+4 [icon:YIELD_PRODUCTION] Production and +4 [icon:YIELD_HAPPINESS] Happiness.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_COAL_TOOLTIP"><Text>+2% [icon:YIELD_PRODUCTION] Production while slotted in a [icon:BUILDING_FACTORY] Factory.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_DYES_TOOLTIP"><Text>+3% [icon:YIELD_GOLD] Gold efficiency toward purchasing units.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_DYES_TOOLTIP"><Text>+3% [icon:YIELD_GOLD] Gold efficiency toward purchasing Units.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_DATES_TOOLTIP"><Text>+4 [icon:YIELD_HAPPINESS] Happiness and +4 [icon:YIELD_CULTURE] Culture.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_FURS_TOOLTIP"><Text>+2 [icon:YIELD_HAPPINESS] Happiness in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital and +5 [icon:YIELD_GOLD] Gold while in a Celebration.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_INCENSE_TOOLTIP"><Text>+8 [icon:YIELD_SCIENCE] Science in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital; +4 [icon:YIELD_SCIENCE] Science in any other [icon:YIELD_CITIES] City.</Text></Row>
@@ -146,7 +146,7 @@
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_COFFEE_TOOLTIP"><Text>+5% [icon:YIELD_PRODUCTION] Production toward Buildings and [icon:WONDER] Wonders.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_QUININE_TOOLTIP"><Text>+2 [icon:YIELD_HAPPINESS] Happiness in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital and +2 [icon:YIELD_SCIENCE] Science while in a Celebration.</Text></Row>
 		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_SUGAR_TOOLTIP"><Text>+1 [icon:YIELD_FOOD] Food and +1 [icon:YIELD_HAPPINESS] Happiness in all Settlements.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_OIL_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Air and Cavalry units; +12% [icon:YIELD_PRODUCTION] Production toward [icon:BUILDING_FACTORY] Factories.</Text></Row>
-		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_RUBBER_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Infantry units; +12% [icon:YIELD_PRODUCTION] Production toward [icon:BUILDING_FACTORY] Factories.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_OIL_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Air and Cavalry Units; +12% [icon:YIELD_PRODUCTION] Production toward [icon:BUILDING_FACTORY] Factories.</Text></Row>
+		<Row Tag="LOC_BBM_MAPS_MOD_RESOURCE_RUBBER_TOOLTIP"><Text>+4% [icon:YIELD_PRODUCTION] Production toward Infantry Units; +12% [icon:YIELD_PRODUCTION] Production toward [icon:BUILDING_FACTORY] Factories.</Text></Row>
 	</EnglishText>
 </Database>

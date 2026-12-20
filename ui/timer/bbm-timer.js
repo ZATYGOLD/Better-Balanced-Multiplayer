@@ -29,34 +29,24 @@
  *           + PerPlayer*players + PerTurn*turnNumber, at most Max (0 = no cap)
  *
  * cities/units are the most any living major civ has; players are the living
- * major civs, AI included, never a companion mod's Observer (isObserverPlayer). The first turn of each
- * Age (inGrace) and an ending Age are untimed and show no timer (isUntimed).
+ * major civs, AI included, never a companion mod's Observer (isObserverPlayer).
+ * The first turn of each Age (inGrace) and an ending Age are untimed (isUntimed).
  *
- * Engine backstop: the engine times an unknown type by TurnTimerTime, which
- * config/timer.sql sets to an hour for Competitive. Whatever phase limit the
- * engine reports, this countdown is shown in its place and always ends the
- * turn first.
+ * Engine backstop: config/timer.sql sets TurnTimerTime to an hour for
+ * Competitive; this countdown replaces whatever the engine shows and always
+ * ends the turn first.
  *
- * Architecture: instead of proxying the action panel's event listener, the
- * panel COMPONENT itself is replaced. Controls.define supports priority-based
- * redefinition, and Controls.getDefinition exposes the base game's PanelAction
- * class, so BBM_PanelAction extends it - inheriting every piece of base logic
- * - and overrides only the timer path. The engine then constructs OUR panel:
- * no listener juggling, no render fighting, one render pipeline.
+ * The action panel component is redefined as a subclass of the base
+ * PanelAction (Controls.getDefinition), overriding only the timer path.
  *
- * Clock: the countdown runs on WALL TIME, not the engine's elapsedTime field.
- * The engine freezes/rewinds elapsedTime for this custom type when certain
- * screens open (e.g. a settlement's production panel), which would stop and
- * then reset the countdown - letting a player extend a turn indefinitely by
- * opening and closing a panel. Anchoring on wall time (frozen only for a real
- * multiplayer pause) makes the clock immune to that. The state lives at MODULE
- * scope (see CLOCK) so it also survives the panel being torn down and rebuilt,
- * and an independent enforcement tick ends the turn on time even while no timer
- * events are firing (panel open). Timer events remain the render trigger.
+ * Clock: the countdown runs on wall time, frozen only by a multiplayer pause,
+ * because the engine freezes and rewinds elapsedTime for this type while some
+ * screens are open (a turn could be extended by reopening a panel). Its state
+ * lives at module scope (CLOCK) so it survives the panel being rebuilt, and an
+ * enforcement tick ends the turn even while no timer events fire.
  *
- * Tiers: the engine hardcodes its red flash + per-second beeps below 20s, so
- * while remaining is above flashStart we clamp what it perceives to keep it
- * calm, then paint the tiers ourselves:
+ * Tiers: the engine flashes red and beeps each second below 20s, so above
+ * flashStart the time it sees is clamped and the tiers are painted here:
  *   orangeStart..flashStart+1  orange text, urgency beep every warnEverySeconds
  *   flashStart..0              engine's red flash + per-second beeps
  */
@@ -440,7 +430,7 @@ function injectRingKeyframes() {
  * Register a subclass of the base game's PanelAction in its place. Everything
  * the base panel does is inherited; only the turn timer path is extended.
  */
-function defineMptPanelAction(base) {
+function defineTimerPanelAction(base) {
 	const PanelAction = base.createInstance;
 	injectRingKeyframes();
 	startEnforcement();   // wall-clock enforcement runs even while the panel is rebuilt
@@ -609,6 +599,6 @@ whenAvailable(configuredTimerType, (configured) => {
 	if (configured !== COMPETITIVE_HASH || !isMultiplayerGame()) return;   // any other timer keeps the game's own panel
 	const backstop = engineBackstop();
 	if (backstop === ENGINE.backstopSeconds) log(`engine backstop (TurnTimerTime): ${backstop}s`);
-	else log(`WARNING: engine backstop (TurnTimerTime) is ${backstop || 'unset'}, expected ${ENGINE.backstopSeconds}s; the engine may end turns early`);
-	whenDefined("panel-action", defineMptPanelAction);
+	else log(`WARNING: engine backstop (TurnTimerTime) is ${backstop || "unset"}, expected ${ENGINE.backstopSeconds}s; the engine may end turns early`);
+	whenDefined("panel-action", defineTimerPanelAction);
 }, { onGiveUp: () => log("game configuration never became readable; competitive timer inactive") });

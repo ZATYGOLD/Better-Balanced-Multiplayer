@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <!-- Civilization changes loaded in this Age (every civilization, not only this Age's). -->
 <Database>
 	<TraitModifiers>
-		<!-- ANtiquity -->
+		<!-- Antiquity -->
 		<!-- Greece -->
 		<Delete ModifierId="TRAIT_MOD_DEMOKRATIA_CULTURE_ENDEAVOR_TOT_MO"/>
 		<Delete ModifierId="TRAIT_MOD_DEMOKRATIA_CULTURE_SANCTION_TOT_MO"/>
@@ -35,7 +34,7 @@
 		<Delete TraitType="TRAIT_QAJAR_ABILITY" ModifierId="MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_MO" />
 		<Row TraitType="TRAIT_QAJAR_ABILITY" ModifierId="BBM_BALANCE_MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_MO" />
 		<Row TraitType="TRAIT_QAJAR_ABILITY" ModifierId="BBM_BALANCE_MOD_CIV_QAJAR_YIELDS_UNDER_SETTLEMENT_CAP_MO_CAPITAL" />
-		<!-- Russa -->
+		<!-- Russia -->
 		<Delete TraitType="TRAIT_RUSSIA_ABILITY" ModifierId="PROSVESHCHENIE_CITY_YIELDS"/>
 		<Row TraitType="TRAIT_RUSSIA_ABILITY" ModifierId="BBM_BALANCE_PROSVESHCHENIE_QUARTER_YIELDS_MODERN"/>
 		<Delete ModifierId="PROSVESHCHENIE_TOWN_FOOD"/>

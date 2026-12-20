@@ -24,7 +24,7 @@
  * The lobby's own summaries list a fixed set of base rules, so a player who
  * joins cannot see the mod's settings. Both are extended:
  *   Game Rules       a list beside the mods list, scrolling on its own, of every
- *                    mod setting (an "BBM" parameter) changed from its default,
+ *                    mod setting (a "BBM" parameter) changed from its default,
  *                    with the base settings the mod extends or regroups, in
  *                    the setup tabs' order. Per-Age rows (and the per-victory
  *                    thresholds) are listed only while their setting is Custom,
