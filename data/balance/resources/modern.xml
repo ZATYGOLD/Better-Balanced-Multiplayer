@@ -17,11 +17,11 @@
 		<Row ModifierId="BBM_BALANCE_MOD_OIL_CAVALRY_HEAVY_PRODUCTION" FieldName="ResourceType" String="RESOURCE_OIL"/>
 		<Row ModifierId="BBM_BALANCE_MOD_RUBBER_INFANTRY_AIR_PRODUCTION" FieldName="ResourceType" String="RESOURCE_RUBBER"/>
 	</ModifierMetadatas>
-	<!-- Oil: +15% Production toward Factories per copy (base 10%). -->
+	<!-- Oil: +12% Production toward Factories per copy (base 10%). -->
 	<ModifierArguments>
 		<Update>
 			<Where ModifierId="MOD_OIL_FACTORY_PRODUCTION" Name="Amount"/>
-			<Set Value="15"/>
+			<Set Value="12"/>
 		</Update>
 	</ModifierArguments>
 </Database>
