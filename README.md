@@ -16,7 +16,7 @@ Better Balanced Multiplayer (BBM) is a set of multiplayer features for **Sid Mei
 
 ## Installation
 
-1. Copy the folder to `…\Sid Meier's Civilization VII\Mods\Multiplayer-Toolkit\`.
+1. Copy the folder to `…\Sid Meier's Civilization VII\Mods\Better-Balanced-Multiplayer\`.
 2. Enable **Better Balanced Multiplayer** in **Main Menu → Additional Content**.
 3. **Every player needs the mod.** Saves made with it need it to load.
 
@@ -132,7 +132,7 @@ The Create Game screen gets a **Map** tab after the Pace tab. Every option below
   - **All** (the default) makes every resource valid in every Age and keeps it across Age transitions (Oil and Rubber arrive in Modern). It comes with custom yields and effects.
     - Military and construction resources come in even counts on each continent.
     - Coal spawns only on open Hills within 2 tiles of a river, lake or coast, never on vegetation, with at most 2 vegetated neighbors (preferably 1 or 2). At least 5 tiles lie between two Coal, and Coal never clusters.
-    - Each player's region gets one resource from each pool: Wealth (Gold, Silver, Rubies, Spices), Harvest (Sugar, Tea, Citrus, Rice) and Comfort (Wine, Quinine, Cocoa, Furs). Neighbors get different resources.
+    - Each player's region gets one resource from each pool: Wealth (Gold, Silver, Rubies, Spices), Harvest (Sugar, Tea, Citrus, Rice), Comfort (Wine, Quinine, Cocoa, Furs) and Settlement (Gypsum, Ivory, Llamas, Coffee, Tobacco), plus 3 of Dates, Incense, Flax, Kaolin, Jade, Mangos, Truffles and Pitch. Only resources the region's land can hold are dealt, and neighbors get different ones where possible.
     - One copy of each of a player's resources lies 2 to 6 tiles from their start; extra copies on larger regions land farther out. That range also holds at least 4 other resources. Each player's region keeps the same density as the rest of the map.
   - **Standard** uses the game's own resources and rules.
 - **Resource Amount**: Sparse, Standard (the default) or Abundant. With Resource List Standard they are 65%, 100% (the game's own density, as in Advanced Settings Pro) and 135% of the game's density; with Resource List All, which already deals every resource, 85%, 100% and 115%.
