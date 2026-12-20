@@ -221,9 +221,19 @@ Every script the mod adds is named `bbm-*.js` and indented with tabs, as in Adva
 - Khmer: Pithi Chrat I / II give +1 / +2 Food on tiles with a Minor River (were on Floodplains).
 - Khmer: Ksekam Chamnon has a Happiness penalty again, now -1 / -2 / -3 in every City other than the Capital (Antiquity / Exploration / Modern; 0.7.6 had none, the base game -5 / -10 / -15).
 
+- Joseon is rebalanced (replacing 0.7.6's changes):
+  - Munchi: initial City Limit of 2 / 3 / 3 in Antiquity / Exploration / Modern (base 1 / 2 / 2; 0.7.6 started at 3 in Exploration and 4 in Modern). Cities other than the Capital have -1 Specialist Limit again (in Modern only without a Seowon).
+  - Joseon Origins and Joseon Renaissance give +1 Specialist Limit in the Capital, and Renaissance gives +1 City Limit instead of +1 Settlement Limit.
+  - Modern civics: Seongnihak and Samgang give +1 Specialist Limit in all Cities, Seonbi +1 Tradition slot, and Gyeongguk Daejeon +1 City Limit.
+  - Seowon: Culture and Science equal to 15% of Production (0.7.6: 25% Culture; base 10% Culture). Built in a Town, it also gives that Town a Migrant.
+  - Confucian Academy: +10 Culture and +1 Happiness adjacency for Science Buildings. Printing House: +10 Science and +1 Production adjacency for Culture Buildings (base +9 each). Neither can be built in the Capital again.
+  - Gwageo I / II give +3 Culture and Silhak +3 Science per Specialist (0.7.6: +2 / +3 and +3; base +1); Gwageo I costs -1 Happiness per Specialist (base -0.5).
+  - Yangban Bureaucracy I / II: +2 / +4 Food and Production per Specialist on their Districts in Cities (base +1 / +2 on Districts with at least 2 / 3 Specialists).
+  - Yangbeobmiui I / II: +25% / +50% Gold towards purchasing Buildings in Towns. II gives +1 Culture per Population in the Capital and Cities with a Seowon (base +0.5) and -5% Culture in other Cities (base -10%).
+  - Hermit Kingdom I / II: +0.5 / +1 Happiness per Population in the Capital and in Towns, and the same Gold per Population in the Capital (0.7.6: Happiness in all Cities).
 - Food Maintenance: Antiquity, Exploration and Modern Buildings (Unique Buildings included) cost 1, 2 and 3 Food maintenance. Palace, City Hall, Warehouse Buildings, Walls and Defensive Fortifications are exempt.
 - Tonga: stronger start bias toward Coast (20, base 15) and Reefs (5, base none).
-- Resources: Horses, Iron, Niter and Rubber give +5% Production toward their units per copy, up to 20% (4 copies; was +3% per copy, no limit). Oil gives +5% toward its units per copy (was +3%) and +15% toward Factories (was +10%). Resource List All's Rubber also gives +15% toward Factories (was +10%).
+- Resources: Horses, Iron, Niter and Rubber give +5% Production toward their units per copy (was +3%). Oil gives +5% toward its units per copy (was +3%) and +15% toward Factories (was +10%). Resource List All's Rubber also gives +15% toward Factories (was +10%).
 - Mementos:
   - Ankus: +1 War Support only on wars you declare, and only while an Army Commander has at least 3 Commendations (was +1 on all wars).
   - Anti-Machiavel: +1 free War Support on wars declared against you, only while an Army Commander has at least 3 Commendations (was +2, always).
@@ -244,7 +254,6 @@ Game Balance returns these civilizations to the base game:
 - Egypt: Gifts of Osiris gives +2 Production on Improvements and Districts on Navigable Rivers in every Age (was +1 per Age) and +1 Tourism from Wonders in Modern (was +2). Akhet I / II give +2 / +3 Food and Kemet I / II +2 / +3 Culture (were +1 / +2). The Medjay keeps its changes.
 - Chola: the Kalam's Combat Strength is back to 30 / 35 / 40, Ranged 35 / 40 / 45 and Bombard 30 / 35 / 40 (Tiers 1 / 2 / 3; were 5 lower).
 - Mughal: Paradise of Nations gives +100% Gold again (was +75%).
-- Joseon: back to the base game in every Age, to be rebalanced later. Cities other than the Capital get -1 Specialist Limit again (in Modern only without a Seowon), and the game's own City Limits return (BBM's started at 3 in Exploration and 4 in Modern). The Seowon converts 10% of Production to Culture (was 25%), and the Confucian Academy and Printing House can't be built in the Capital. Gwageo I / II give +1 Culture and Silhak +1 Science per Specialist (were +2 / +3 and +3). Hermit Kingdom I / II give Happiness per Population in the Capital only (was all Cities). Yangban Bureaucracy I / II give +1 / +2 Food and Production on Districts with at least 2 / 3 Specialists (was +1 per Specialist, up to 2 / 4). Yangbeobmiui has its -10% Culture in other Cities again.
 
 ### 0.7.6
 

@@ -1407,6 +1407,7 @@
 					<Item>data/balance/governments/exploration-gameeffects.xml</Item>
 					<Item>data/balance/governments/exploration.xml</Item>
 					<Item>data/balance/constructibles/exploration.xml</Item>
+					<Item>data/balance/progression-trees/exploration.xml</Item>
 					<Item>data/balance/resources/exploration.xml</Item>
 					<Item>data/balance/resources/exploration-gameeffects.xml</Item>
 					<Item>data/balance/resources/exploration.sql</Item>

@@ -4,14 +4,8 @@
 -- Resource List All: the Exploration resource effects (effects-exploration.xml), active for every player.
 INSERT OR IGNORE INTO GameModifiers (ModifierId)
     VALUES
-        ('BBM_MAPS_E_HORSES_CAVALRY_PRODUCTION_1'),
-        ('BBM_MAPS_E_HORSES_CAVALRY_PRODUCTION_2'),
-        ('BBM_MAPS_E_HORSES_CAVALRY_PRODUCTION_3'),
-        ('BBM_MAPS_E_HORSES_CAVALRY_PRODUCTION_4'),
-        ('BBM_MAPS_E_IRON_INFANTRY_PRODUCTION_1'),
-        ('BBM_MAPS_E_IRON_INFANTRY_PRODUCTION_2'),
-        ('BBM_MAPS_E_IRON_INFANTRY_PRODUCTION_3'),
-        ('BBM_MAPS_E_IRON_INFANTRY_PRODUCTION_4'),
+        ('BBM_MAPS_E_HORSES_CAVALRY_PRODUCTION'),
+        ('BBM_MAPS_E_IRON_INFANTRY_PRODUCTION'),
         ('BBM_MAPS_E_COTTON_FOOD'),
         ('BBM_MAPS_E_COTTON_PRODUCTION'),
         ('BBM_MAPS_E_COWRIE_CITY_GOLD'),

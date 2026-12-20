@@ -39,4 +39,35 @@
 	<Constructible_ValidTerrains>
 		<Row ConstructibleType="IMPROVEMENT_TERRACE_FARM" TerrainType="TERRAIN_MOUNTAIN"/>
 	</Constructible_ValidTerrains>
+
+	<!-- Joseon: Confucian Academy +10 Culture and Happiness adjacency for Science Buildings;
+	Printing House +10 Science and Production adjacency for Culture Buildings. -->
+	<Constructible_YieldChanges>
+		<Update>
+			<Where ConstructibleType="BUILDING_CONFUCIAN_ACADEMY" YieldType="YIELD_CULTURE"/>
+			<Set YieldChange="10"/>
+		</Update>
+		<Update>
+			<Where ConstructibleType="BUILDING_PRINTING_HOUSE" YieldType="YIELD_SCIENCE"/>
+			<Set YieldChange="10"/>
+		</Update>
+	</Constructible_YieldChanges>
+	<Adjacency_YieldChanges>
+		<Row ID="BBMBalanceConfucianAcademyScienceHappiness" YieldType="YIELD_HAPPINESS" YieldChange="1" TilesRequired="1" AdjacentConstructibleTag="SCIENCE"/>
+		<Row ID="BBMBalancePrintingHouseCultureProduction" YieldType="YIELD_PRODUCTION" YieldChange="1" TilesRequired="1" AdjacentConstructibleTag="CULTURE"/>
+	</Adjacency_YieldChanges>
+	<Constructible_Adjacencies>
+		<Row ConstructibleType="BUILDING_CONFUCIAN_ACADEMY" YieldChangeId="BBMBalanceConfucianAcademyScienceHappiness"/>
+		<Row ConstructibleType="BUILDING_PRINTING_HOUSE" YieldChangeId="BBMBalancePrintingHouseCultureProduction"/>
+	</Constructible_Adjacencies>
+
+	<!-- Joseon: Seowon Science and Town Migrant (Unique Quarter modifiers are game-wide). -->
+	<GameModifiers>
+		<Row ModifierId="BBM_BALANCE_SEOWON_SCIENCE_CONVERSION"/>
+		<Row ModifierId="BBM_BALANCE_SEOWON_TOWN_MIGRANT"/>
+	</GameModifiers>
+	<UniqueQuarterModifiers>
+		<Row UniqueQuarterType="QUARTER_SEOWON" ModifierId="BBM_BALANCE_SEOWON_SCIENCE_CONVERSION"/>
+		<Row UniqueQuarterType="QUARTER_SEOWON" ModifierId="BBM_BALANCE_SEOWON_TOWN_MIGRANT"/>
+	</UniqueQuarterModifiers>
 </Database>

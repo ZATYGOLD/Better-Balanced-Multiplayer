@@ -312,4 +312,31 @@
 		<Argument name="Tooltip">LOC_TRAIT_RUSSIA_ABILITY_NAME</Argument>
 	</Modifier>
 
+	<!-- Joseon: Origins and Renaissance civics, and the Seowon. -->
+	<Modifier id="BBM_BALANCE_JOSEON_CAPITAL_SPECIALIST_LIMIT" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADJUST_WORKER_CAP" permanent="true">
+		<Argument name="Amount">1</Argument>
+		<String context="Description">LOC_BBM_BALANCE_JOSEON_CAPITAL_SPECIALIST_LIMIT_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_SEOWON_SCIENCE_CONVERSION" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_CONVERSION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_HAS_UNIQUE_QUARTER">
+				<Argument name="UniqueQuarterType">QUARTER_SEOWON</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="FromYieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="ToYieldType">YIELD_SCIENCE</Argument>
+		<Argument name="Percent">15</Argument>
+		<Argument name="Tooltip">LOC_QUARTER_SEOWON_NAME</Argument>
+	</Modifier>
+	<Modifier id="BBM_BALANCE_SEOWON_TOWN_MIGRANT" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_GRANT_UNIT" permanent="true">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_HAS_UNIQUE_QUARTER">
+				<Argument name="UniqueQuarterType">QUARTER_SEOWON</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_TOWN"/>
+		</SubjectRequirements>
+		<Argument name="UnitType">UNIT_MIGRANT</Argument>
+		<Argument name="Amount">1</Argument>
+	</Modifier>
+
 </GameEffects>

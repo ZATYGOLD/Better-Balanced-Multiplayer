@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Game Balance: Exploration tech and civic tree changes. -->
+<Database>
+	<ProgressionTreeNodeUnlocks>
+		<!-- Joseon: Renaissance gives +1 City Limit and +1 Specialist Limit in the Capital instead of +1 Settlement Limit -->
+		<Delete ProgressionTreeNodeType="NODE_CIVIC_EX_JOSEON_RENAISSANCE" TargetType="MOD_EX_SETTLEMENT_CAP_INCREASE"/>
+		<Row ProgressionTreeNodeType="NODE_CIVIC_EX_JOSEON_RENAISSANCE" TargetKind="KIND_MODIFIER" TargetType="MOD_PROGRESSION_TREE_JOSEON_CITY_LIMIT" UnlockDepth="1"/>
+		<Row ProgressionTreeNodeType="NODE_CIVIC_EX_JOSEON_RENAISSANCE" TargetKind="KIND_MODIFIER" TargetType="BBM_BALANCE_JOSEON_CAPITAL_SPECIALIST_LIMIT" UnlockDepth="1"/>
+	</ProgressionTreeNodeUnlocks>
+</Database>

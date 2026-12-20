@@ -15,6 +15,8 @@
 		<!-- Shawnee -->
 		<Delete TargetType="TRADITION_HELIKHILENAWEWIPE_I"/>
 		<Row ProgressionTreeNodeType="NODE_CIVIC_AQ_SHAWNEE_ORIGINS" TargetKind="KIND_TRADITION" TargetType="BBM_BALANCE_TRADITION_TAKESIYAKE_YEPEPOKI_I" />
+		<!-- Joseon: Origins also gives +1 Specialist Limit in the Capital -->
+		<Row ProgressionTreeNodeType="NODE_CIVIC_AQ_JOSEON_ORIGINS" TargetKind="KIND_MODIFIER" TargetType="BBM_BALANCE_JOSEON_CAPITAL_SPECIALIST_LIMIT" UnlockDepth="1"/>
 		<!-- Iron Working II -->
 		<Row ProgressionTreeNodeType="NODE_TECH_AQ_IRON_WORKING" TargetKind="KIND_UNIT" TargetType="UNIT_ARCHER_2" UnlockDepth="2"/>
 		<Row ProgressionTreeNodeType="NODE_TECH_AQ_IRON_WORKING" TargetKind="KIND_UNIT" TargetType="UNIT_BURNING_ARROW_3" UnlockDepth="2" RequiredTraitType="TRAIT_MISSISSIPPIAN"/>
